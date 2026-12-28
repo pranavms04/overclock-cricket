@@ -1,0 +1,75 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-night: #0b1420;
+  --color-stand: #16222f;
+  --color-turf: #1f6b45; /* ground only */
+  --color-floodlight: #f4f1e6;
+  --color-amber: #ffb627; /* time pressure only */
+  --color-leather: #d6404a; /* penalty only */
+  /* Supporting neutrals, both mixed from Night and Floodlight. */
+  --color-muted: #b3b9bd;
+  --color-line: #3a4856;
+  --color-spin: #4f9cf0; /* spin in charts only */
+
+  --font-display: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --font-sans: 'Instrument Sans Variable', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background: var(--color-night);
+    color: var(--color-floodlight);
+    color-scheme: dark;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: 1.02;
+    text-wrap: balance;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-floodlight);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  #main:focus {
+    outline: none;
+  }
+}
+
+@utility clock {
+  font-family: var(--font-display);
+  font-variant-numeric: tabular-nums;
+}
+
+.ring-burn {
+  transition:
+    stroke-dasharray 300ms ease-out,
+    stroke-dashoffset 300ms ease-out,
+    stroke 300ms ease-out;
+}
+/* Reduced motion: scenes change behind a short fade instead of moving. */
+.scene-fade {
+  position: absolute;
+  inset: 0;
+  background: var(--color-night);
+  pointer-events: none;
+  animation: scene-fade 450ms ease-out forwards;
+}
+@keyframes scene-fade {
+  to {
+    opacity: 0;
+  }
+}
+.fielder {
+  transition: transform 700ms ease-in-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ring-burn,
+  .fielder {
+    transition: none;
+  }
+}

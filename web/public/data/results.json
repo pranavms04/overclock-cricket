@@ -1,0 +1,417 @@
+{
+  "schema_version": 1,
+  "is_sample": false,
+  "first_date": "2008-04-18",
+  "last_date": "2026-05-31",
+  "matches": 1243,
+  "overs": 47756,
+  "first_test_season": 2018,
+  "scores": [
+    {
+      "question": "runs",
+      "split": "season",
+      "model": "simple_average",
+      "rows": 23148,
+      "matches": 600,
+      "error": 24.703,
+      "gain": {
+        "low": -9.1,
+        "mid": -8.2,
+        "high": -7.2
+      }
+    },
+    {
+      "question": "runs",
+      "split": "season",
+      "model": "recent_average",
+      "rows": 23148,
+      "matches": 600,
+      "error": 22.827,
+      "gain": null
+    },
+    {
+      "question": "runs",
+      "split": "season",
+      "model": "linear",
+      "rows": 23148,
+      "matches": 600,
+      "error": 22.0507,
+      "gain": {
+        "low": 2.8,
+        "mid": 3.4,
+        "high": 4.0
+      }
+    },
+    {
+      "question": "runs",
+      "split": "season",
+      "model": "lightgbm",
+      "rows": 23148,
+      "matches": 600,
+      "error": 21.3571,
+      "gain": {
+        "low": 5.7,
+        "mid": 6.4,
+        "high": 7.3
+      }
+    },
+    {
+      "question": "runs",
+      "split": "match",
+      "model": "simple_average",
+      "rows": 46321,
+      "matches": 1200,
+      "error": 22.4545,
+      "gain": {
+        "low": -7.5,
+        "mid": -6.9,
+        "high": -6.3
+      }
+    },
+    {
+      "question": "runs",
+      "split": "match",
+      "model": "recent_average",
+      "rows": 46321,
+      "matches": 1200,
+      "error": 21.0049,
+      "gain": null
+    },
+    {
+      "question": "runs",
+      "split": "match",
+      "model": "linear",
+      "rows": 46321,
+      "matches": 1200,
+      "error": 20.3188,
+      "gain": {
+        "low": 2.9,
+        "mid": 3.3,
+        "high": 3.6
+      }
+    },
+    {
+      "question": "runs",
+      "split": "match",
+      "model": "lightgbm",
+      "rows": 46321,
+      "matches": 1200,
+      "error": 19.6076,
+      "gain": {
+        "low": 6.1,
+        "mid": 6.7,
+        "high": 7.2
+      }
+    },
+    {
+      "question": "wickets",
+      "split": "season",
+      "model": "simple_average",
+      "rows": 23148,
+      "matches": 600,
+      "error": 0.8319,
+      "gain": {
+        "low": -5.0,
+        "mid": -4.3,
+        "high": -3.5
+      }
+    },
+    {
+      "question": "wickets",
+      "split": "season",
+      "model": "recent_average",
+      "rows": 23148,
+      "matches": 600,
+      "error": 0.7978,
+      "gain": null
+    },
+    {
+      "question": "wickets",
+      "split": "season",
+      "model": "linear",
+      "rows": 23148,
+      "matches": 600,
+      "error": 0.8027,
+      "gain": {
+        "low": -1.1,
+        "mid": -0.6,
+        "high": -0.1
+      }
+    },
+    {
+      "question": "wickets",
+      "split": "season",
+      "model": "lightgbm",
+      "rows": 23148,
+      "matches": 600,
+      "error": 0.7886,
+      "gain": {
+        "low": 0.8,
+        "mid": 1.2,
+        "high": 1.5
+      }
+    },
+    {
+      "question": "wickets",
+      "split": "match",
+      "model": "simple_average",
+      "rows": 46321,
+      "matches": 1200,
+      "error": 0.8298,
+      "gain": {
+        "low": -5.1,
+        "mid": -4.6,
+        "high": -4.1
+      }
+    },
+    {
+      "question": "wickets",
+      "split": "match",
+      "model": "recent_average",
+      "rows": 46321,
+      "matches": 1200,
+      "error": 0.7934,
+      "gain": null
+    },
+    {
+      "question": "wickets",
+      "split": "match",
+      "model": "linear",
+      "rows": 46321,
+      "matches": 1200,
+      "error": 0.7941,
+      "gain": {
+        "low": -0.4,
+        "mid": -0.1,
+        "high": 0.2
+      }
+    },
+    {
+      "question": "wickets",
+      "split": "match",
+      "model": "lightgbm",
+      "rows": 46321,
+      "matches": 1200,
+      "error": 0.7817,
+      "gain": {
+        "low": 1.3,
+        "mid": 1.5,
+        "high": 1.7
+      }
+    },
+    {
+      "question": "chase",
+      "split": "season",
+      "model": "simple_average",
+      "rows": 11023,
+      "matches": 582,
+      "error": 0.2495,
+      "gain": null
+    },
+    {
+      "question": "chase",
+      "split": "season",
+      "model": "logistic",
+      "rows": 11023,
+      "matches": 582,
+      "error": 0.1425,
+      "gain": {
+        "low": 37.4,
+        "mid": 42.9,
+        "high": 48.5
+      }
+    },
+    {
+      "question": "chase",
+      "split": "season",
+      "model": "lightgbm",
+      "rows": 11023,
+      "matches": 582,
+      "error": 0.1447,
+      "gain": {
+        "low": 37.1,
+        "mid": 42.0,
+        "high": 47.2
+      }
+    },
+    {
+      "question": "chase",
+      "split": "match",
+      "model": "simple_average",
+      "rows": 22062,
+      "matches": 1165,
+      "error": 0.2498,
+      "gain": null
+    },
+    {
+      "question": "chase",
+      "split": "match",
+      "model": "logistic",
+      "rows": 22062,
+      "matches": 1165,
+      "error": 0.1453,
+      "gain": {
+        "low": 37.9,
+        "mid": 41.8,
+        "high": 45.6
+      }
+    },
+    {
+      "question": "chase",
+      "split": "match",
+      "model": "lightgbm",
+      "rows": 22062,
+      "matches": 1165,
+      "error": 0.1481,
+      "gain": {
+        "low": 37.1,
+        "mid": 40.7,
+        "high": 44.1
+      }
+    },
+    {
+      "question": "first_innings",
+      "split": "season",
+      "model": "simple_average",
+      "rows": 11640,
+      "matches": 585,
+      "error": 0.2485,
+      "gain": null
+    },
+    {
+      "question": "first_innings",
+      "split": "season",
+      "model": "logistic",
+      "rows": 11640,
+      "matches": 585,
+      "error": 0.2225,
+      "gain": {
+        "low": 6.8,
+        "mid": 10.5,
+        "high": 14.2
+      }
+    },
+    {
+      "question": "first_innings",
+      "split": "match",
+      "model": "simple_average",
+      "rows": 23353,
+      "matches": 1175,
+      "error": 0.2486,
+      "gain": null
+    },
+    {
+      "question": "first_innings",
+      "split": "match",
+      "model": "logistic",
+      "rows": 23353,
+      "matches": 1175,
+      "error": 0.2251,
+      "gain": {
+        "low": 6.9,
+        "mid": 9.5,
+        "high": 11.9
+      }
+    }
+  ],
+  "chase_calibration": [
+    {
+      "predicted": 0.046,
+      "actual": 0.045,
+      "count": 1840
+    },
+    {
+      "predicted": 0.148,
+      "actual": 0.156,
+      "count": 1242
+    },
+    {
+      "predicted": 0.25,
+      "actual": 0.234,
+      "count": 1051
+    },
+    {
+      "predicted": 0.347,
+      "actual": 0.337,
+      "count": 918
+    },
+    {
+      "predicted": 0.45,
+      "actual": 0.409,
+      "count": 850
+    },
+    {
+      "predicted": 0.551,
+      "actual": 0.521,
+      "count": 853
+    },
+    {
+      "predicted": 0.651,
+      "actual": 0.635,
+      "count": 742
+    },
+    {
+      "predicted": 0.752,
+      "actual": 0.744,
+      "count": 864
+    },
+    {
+      "predicted": 0.85,
+      "actual": 0.839,
+      "count": 977
+    },
+    {
+      "predicted": 0.965,
+      "actual": 0.967,
+      "count": 1686
+    }
+  ],
+  "simulator": {
+    "matches": 464,
+    "error": 0.1414,
+    "baseline_error": 0.25,
+    "calibration": [
+      {
+        "predicted": 0.072,
+        "actual": 0.103,
+        "count": 156
+      },
+      {
+        "predicted": 0.294,
+        "actual": 0.4,
+        "count": 80
+      },
+      {
+        "predicted": 0.501,
+        "actual": 0.578,
+        "count": 45
+      },
+      {
+        "predicted": 0.69,
+        "actual": 0.736,
+        "count": 53
+      },
+      {
+        "predicted": 0.934,
+        "actual": 0.908,
+        "count": 130
+      }
+    ]
+  },
+  "dew": {
+    "runs": {
+      "low": -0.75,
+      "mid": -0.21,
+      "high": 0.32
+    },
+    "overs": 34845,
+    "matches": 947
+  },
+  "over_times": {
+    "innings": 0,
+    "innings_needed": 20,
+    "model": null,
+    "error_seconds": null,
+    "baseline_error_seconds": null
+  }
+}

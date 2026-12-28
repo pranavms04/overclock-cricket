@@ -1,0 +1,8 @@
+*
+!config
+!api/pyproject.toml
+!api/uv.lock
+!api/alembic.ini
+!api/migrations
+!api/overclock
+**/__pycache__

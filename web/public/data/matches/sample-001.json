@@ -1,0 +1,949 @@
+{
+  "schema_version": 1,
+  "is_sample": true,
+  "id": "sample-001",
+  "title": "Mesa Kites v Harbour Lanterns",
+  "venue": "Invented ground",
+  "innings": [
+    {
+      "number": 1,
+      "batting_team": "Mesa Kites",
+      "bowling_team": "Harbour Lanterns",
+      "scheduled_overs": 20,
+      "allowance_seconds": 0,
+      "target": null,
+      "bowlers": [
+        {
+          "id": "ives",
+          "name": "R. Ives",
+          "type": "pace"
+        },
+        {
+          "id": "maro",
+          "name": "T. Maro",
+          "type": "pace"
+        },
+        {
+          "id": "quill",
+          "name": "S. Quill",
+          "type": "pace"
+        },
+        {
+          "id": "adeni",
+          "name": "K. Adeni",
+          "type": "spin"
+        },
+        {
+          "id": "voss",
+          "name": "L. Voss",
+          "type": "spin"
+        },
+        {
+          "id": "penn",
+          "name": "J. Penn",
+          "type": "pace"
+        }
+      ],
+      "overs": [
+        {
+          "over": 1,
+          "bowler_id": "quill",
+          "start_seconds": 0,
+          "end_seconds": 259,
+          "runs": 13,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.14,
+            "mid": 0.28,
+            "high": 0.43
+          },
+          "win_probability": {
+            "low": 0.01,
+            "mid": 0.16,
+            "high": 0.3
+          }
+        },
+        {
+          "over": 2,
+          "bowler_id": "maro",
+          "start_seconds": 259,
+          "end_seconds": 589,
+          "runs": 8,
+          "wickets": 1,
+          "delays": [
+            {
+              "type": "wicket",
+              "seconds": 76
+            }
+          ],
+          "penalty_risk": {
+            "low": 0.2,
+            "mid": 0.33,
+            "high": 0.47
+          },
+          "win_probability": {
+            "low": 0.22,
+            "mid": 0.35,
+            "high": 0.49
+          }
+        },
+        {
+          "over": 3,
+          "bowler_id": "penn",
+          "start_seconds": 589,
+          "end_seconds": 852,
+          "runs": 4,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.2,
+            "mid": 0.33,
+            "high": 0.47
+          },
+          "win_probability": {
+            "low": 0.39,
+            "mid": 0.52,
+            "high": 0.65
+          }
+        },
+        {
+          "over": 4,
+          "bowler_id": "ives",
+          "start_seconds": 852,
+          "end_seconds": 1181,
+          "runs": 3,
+          "wickets": 1,
+          "delays": [
+            {
+              "type": "wicket",
+              "seconds": 70
+            }
+          ],
+          "penalty_risk": {
+            "low": 0.27,
+            "mid": 0.4,
+            "high": 0.53
+          },
+          "win_probability": {
+            "low": 0.55,
+            "mid": 0.68,
+            "high": 0.81
+          }
+        },
+        {
+          "over": 5,
+          "bowler_id": "quill",
+          "start_seconds": 1181,
+          "end_seconds": 1449,
+          "runs": 12,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.29,
+            "mid": 0.41,
+            "high": 0.53
+          },
+          "win_probability": {
+            "low": 0.46,
+            "mid": 0.58,
+            "high": 0.7
+          }
+        },
+        {
+          "over": 6,
+          "bowler_id": "voss",
+          "start_seconds": 1449,
+          "end_seconds": 1652,
+          "runs": 2,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.23,
+            "mid": 0.35,
+            "high": 0.46
+          },
+          "win_probability": {
+            "low": 0.53,
+            "mid": 0.64,
+            "high": 0.76
+          }
+        },
+        {
+          "over": 7,
+          "bowler_id": "adeni",
+          "start_seconds": 1652,
+          "end_seconds": 2001,
+          "runs": 11,
+          "wickets": 0,
+          "delays": [
+            {
+              "type": "timeout",
+              "seconds": 150
+            }
+          ],
+          "penalty_risk": {
+            "low": 0.17,
+            "mid": 0.28,
+            "high": 0.38
+          },
+          "win_probability": {
+            "low": 0.47,
+            "mid": 0.57,
+            "high": 0.68
+          }
+        },
+        {
+          "over": 8,
+          "bowler_id": "voss",
+          "start_seconds": 2001,
+          "end_seconds": 2225,
+          "runs": 4,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.13,
+            "mid": 0.23,
+            "high": 0.33
+          },
+          "win_probability": {
+            "low": 0.49,
+            "mid": 0.59,
+            "high": 0.69
+          }
+        },
+        {
+          "over": 9,
+          "bowler_id": "adeni",
+          "start_seconds": 2225,
+          "end_seconds": 2420,
+          "runs": 3,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.07,
+            "mid": 0.16,
+            "high": 0.26
+          },
+          "win_probability": {
+            "low": 0.51,
+            "mid": 0.61,
+            "high": 0.71
+          }
+        },
+        {
+          "over": 10,
+          "bowler_id": "voss",
+          "start_seconds": 2420,
+          "end_seconds": 2624,
+          "runs": 8,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.02,
+            "mid": 0.11,
+            "high": 0.2
+          },
+          "win_probability": {
+            "low": 0.49,
+            "mid": 0.58,
+            "high": 0.67
+          }
+        },
+        {
+          "over": 11,
+          "bowler_id": "adeni",
+          "start_seconds": 2624,
+          "end_seconds": 3017,
+          "runs": 14,
+          "wickets": 1,
+          "delays": [
+            {
+              "type": "wicket",
+              "seconds": 80
+            },
+            {
+              "type": "review",
+              "seconds": 96
+            }
+          ],
+          "penalty_risk": {
+            "low": 0.13,
+            "mid": 0.21,
+            "high": 0.3
+          },
+          "win_probability": {
+            "low": 0.49,
+            "mid": 0.58,
+            "high": 0.66
+          }
+        },
+        {
+          "over": 12,
+          "bowler_id": "voss",
+          "start_seconds": 3017,
+          "end_seconds": 3213,
+          "runs": 11,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.06,
+            "mid": 0.14,
+            "high": 0.21
+          },
+          "win_probability": {
+            "low": 0.45,
+            "mid": 0.53,
+            "high": 0.61
+          }
+        },
+        {
+          "over": 13,
+          "bowler_id": "adeni",
+          "start_seconds": 3213,
+          "end_seconds": 3427,
+          "runs": 6,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.01,
+            "mid": 0.09,
+            "high": 0.16
+          },
+          "win_probability": {
+            "low": 0.45,
+            "mid": 0.52,
+            "high": 0.59
+          }
+        },
+        {
+          "over": 14,
+          "bowler_id": "penn",
+          "start_seconds": 3427,
+          "end_seconds": 3896,
+          "runs": 3,
+          "wickets": 1,
+          "delays": [
+            {
+              "type": "wicket",
+              "seconds": 59
+            },
+            {
+              "type": "timeout",
+              "seconds": 150
+            }
+          ],
+          "penalty_risk": {
+            "low": 0.05,
+            "mid": 0.11,
+            "high": 0.18
+          },
+          "win_probability": {
+            "low": 0.54,
+            "mid": 0.6,
+            "high": 0.67
+          }
+        },
+        {
+          "over": 15,
+          "bowler_id": "maro",
+          "start_seconds": 3896,
+          "end_seconds": 4165,
+          "runs": 10,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.04,
+            "mid": 0.1,
+            "high": 0.16
+          },
+          "win_probability": {
+            "low": 0.51,
+            "mid": 0.57,
+            "high": 0.63
+          }
+        },
+        {
+          "over": 16,
+          "bowler_id": "quill",
+          "start_seconds": 4165,
+          "end_seconds": 4419,
+          "runs": 8,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.03,
+            "mid": 0.08,
+            "high": 0.13
+          },
+          "win_probability": {
+            "low": 0.49,
+            "mid": 0.54,
+            "high": 0.6
+          }
+        },
+        {
+          "over": 17,
+          "bowler_id": "maro",
+          "start_seconds": 4419,
+          "end_seconds": 4762,
+          "runs": 5,
+          "wickets": 1,
+          "delays": [
+            {
+              "type": "wicket",
+              "seconds": 90
+            }
+          ],
+          "penalty_risk": {
+            "low": 0.11,
+            "mid": 0.16,
+            "high": 0.2
+          },
+          "win_probability": {
+            "low": 0.56,
+            "mid": 0.61,
+            "high": 0.66
+          }
+        },
+        {
+          "over": 18,
+          "bowler_id": "ives",
+          "start_seconds": 4762,
+          "end_seconds": 5019,
+          "runs": 5,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.08,
+            "mid": 0.12,
+            "high": 0.16
+          },
+          "win_probability": {
+            "low": 0.56,
+            "mid": 0.6,
+            "high": 0.64
+          }
+        },
+        {
+          "over": 19,
+          "bowler_id": "quill",
+          "start_seconds": 5019,
+          "end_seconds": 5292,
+          "runs": 11,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0,
+            "mid": 0,
+            "high": 0
+          },
+          "win_probability": {
+            "low": 0.53,
+            "mid": 0.56,
+            "high": 0.6
+          }
+        },
+        {
+          "over": 20,
+          "bowler_id": "maro",
+          "start_seconds": 5292,
+          "end_seconds": 5533,
+          "runs": 12,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0,
+            "mid": 0,
+            "high": 0
+          },
+          "win_probability": {
+            "low": 0.49,
+            "mid": 0.52,
+            "high": 0.55
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "batting_team": "Harbour Lanterns",
+      "bowling_team": "Mesa Kites",
+      "scheduled_overs": 20,
+      "allowance_seconds": 0,
+      "target": 154,
+      "bowlers": [
+        {
+          "id": "brandt",
+          "name": "O. Brandt",
+          "type": "pace"
+        },
+        {
+          "id": "sorel",
+          "name": "D. Sorel",
+          "type": "pace"
+        },
+        {
+          "id": "okafor",
+          "name": "E. Okafor",
+          "type": "pace"
+        },
+        {
+          "id": "lindqvist",
+          "name": "A. Lindqvist",
+          "type": "spin"
+        },
+        {
+          "id": "tamsin",
+          "name": "P. Tamsin",
+          "type": "spin"
+        },
+        {
+          "id": "rook",
+          "name": "C. Rook",
+          "type": "pace"
+        }
+      ],
+      "overs": [
+        {
+          "over": 1,
+          "bowler_id": "okafor",
+          "start_seconds": 0,
+          "end_seconds": 239,
+          "runs": 3,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.12,
+            "mid": 0.27,
+            "high": 0.41
+          },
+          "win_probability": {
+            "low": 0.24,
+            "mid": 0.39,
+            "high": 0.53
+          }
+        },
+        {
+          "over": 2,
+          "bowler_id": "sorel",
+          "start_seconds": 239,
+          "end_seconds": 506,
+          "runs": 7,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.13,
+            "mid": 0.27,
+            "high": 0.4
+          },
+          "win_probability": {
+            "low": 0.24,
+            "mid": 0.37,
+            "high": 0.51
+          }
+        },
+        {
+          "over": 3,
+          "bowler_id": "rook",
+          "start_seconds": 506,
+          "end_seconds": 851,
+          "runs": 8,
+          "wickets": 0,
+          "delays": [
+            {
+              "type": "review",
+              "seconds": 87
+            }
+          ],
+          "penalty_risk": {
+            "low": 0.2,
+            "mid": 0.33,
+            "high": 0.47
+          },
+          "win_probability": {
+            "low": 0.22,
+            "mid": 0.35,
+            "high": 0.49
+          }
+        },
+        {
+          "over": 4,
+          "bowler_id": "sorel",
+          "start_seconds": 851,
+          "end_seconds": 1171,
+          "runs": 9,
+          "wickets": 1,
+          "delays": [
+            {
+              "type": "wicket",
+              "seconds": 83
+            }
+          ],
+          "penalty_risk": {
+            "low": 0.26,
+            "mid": 0.39,
+            "high": 0.52
+          },
+          "win_probability": {
+            "low": 0.27,
+            "mid": 0.4,
+            "high": 0.53
+          }
+        },
+        {
+          "over": 5,
+          "bowler_id": "okafor",
+          "start_seconds": 1171,
+          "end_seconds": 1519,
+          "runs": 2,
+          "wickets": 1,
+          "delays": [
+            {
+              "type": "wicket",
+              "seconds": 87
+            }
+          ],
+          "penalty_risk": {
+            "low": 0.37,
+            "mid": 0.49,
+            "high": 0.61
+          },
+          "win_probability": {
+            "low": 0.37,
+            "mid": 0.49,
+            "high": 0.61
+          }
+        },
+        {
+          "over": 6,
+          "bowler_id": "lindqvist",
+          "start_seconds": 1519,
+          "end_seconds": 1734,
+          "runs": 10,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.33,
+            "mid": 0.44,
+            "high": 0.55
+          },
+          "win_probability": {
+            "low": 0.34,
+            "mid": 0.46,
+            "high": 0.57
+          }
+        },
+        {
+          "over": 7,
+          "bowler_id": "tamsin",
+          "start_seconds": 1734,
+          "end_seconds": 2080,
+          "runs": 12,
+          "wickets": 0,
+          "delays": [
+            {
+              "type": "timeout",
+              "seconds": 150
+            }
+          ],
+          "penalty_risk": {
+            "low": 0.26,
+            "mid": 0.36,
+            "high": 0.47
+          },
+          "win_probability": {
+            "low": 0.3,
+            "mid": 0.41,
+            "high": 0.52
+          }
+        },
+        {
+          "over": 8,
+          "bowler_id": "lindqvist",
+          "start_seconds": 2080,
+          "end_seconds": 2389,
+          "runs": 13,
+          "wickets": 1,
+          "delays": [
+            {
+              "type": "wicket",
+              "seconds": 94
+            }
+          ],
+          "penalty_risk": {
+            "low": 0.32,
+            "mid": 0.42,
+            "high": 0.53
+          },
+          "win_probability": {
+            "low": 0.32,
+            "mid": 0.43,
+            "high": 0.53
+          }
+        },
+        {
+          "over": 9,
+          "bowler_id": "tamsin",
+          "start_seconds": 2389,
+          "end_seconds": 2680,
+          "runs": 7,
+          "wickets": 0,
+          "delays": [
+            {
+              "type": "review",
+              "seconds": 80
+            }
+          ],
+          "penalty_risk": {
+            "low": 0.37,
+            "mid": 0.47,
+            "high": 0.57
+          },
+          "win_probability": {
+            "low": 0.31,
+            "mid": 0.41,
+            "high": 0.51
+          }
+        },
+        {
+          "over": 10,
+          "bowler_id": "lindqvist",
+          "start_seconds": 2680,
+          "end_seconds": 2960,
+          "runs": 5,
+          "wickets": 0,
+          "delays": [
+            {
+              "type": "review",
+              "seconds": 73
+            }
+          ],
+          "penalty_risk": {
+            "low": 0.42,
+            "mid": 0.51,
+            "high": 0.6
+          },
+          "win_probability": {
+            "low": 0.32,
+            "mid": 0.41,
+            "high": 0.5
+          }
+        },
+        {
+          "over": 11,
+          "bowler_id": "tamsin",
+          "start_seconds": 2960,
+          "end_seconds": 3162,
+          "runs": 9,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.34,
+            "mid": 0.42,
+            "high": 0.5
+          },
+          "win_probability": {
+            "low": 0.3,
+            "mid": 0.38,
+            "high": 0.46
+          }
+        },
+        {
+          "over": 12,
+          "bowler_id": "lindqvist",
+          "start_seconds": 3162,
+          "end_seconds": 3368,
+          "runs": 5,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.25,
+            "mid": 0.33,
+            "high": 0.41
+          },
+          "win_probability": {
+            "low": 0.31,
+            "mid": 0.39,
+            "high": 0.47
+          }
+        },
+        {
+          "over": 13,
+          "bowler_id": "tamsin",
+          "start_seconds": 3368,
+          "end_seconds": 3581,
+          "runs": 2,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.17,
+            "mid": 0.25,
+            "high": 0.32
+          },
+          "win_probability": {
+            "low": 0.37,
+            "mid": 0.44,
+            "high": 0.51
+          }
+        },
+        {
+          "over": 14,
+          "bowler_id": "brandt",
+          "start_seconds": 3581,
+          "end_seconds": 4081,
+          "runs": 4,
+          "wickets": 1,
+          "delays": [
+            {
+              "type": "wicket",
+              "seconds": 87
+            },
+            {
+              "type": "timeout",
+              "seconds": 150
+            }
+          ],
+          "penalty_risk": {
+            "low": 0.34,
+            "mid": 0.4,
+            "high": 0.47
+          },
+          "win_probability": {
+            "low": 0.5,
+            "mid": 0.56,
+            "high": 0.63
+          }
+        },
+        {
+          "over": 15,
+          "bowler_id": "okafor",
+          "start_seconds": 4081,
+          "end_seconds": 4344,
+          "runs": 3,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.35,
+            "mid": 0.41,
+            "high": 0.47
+          },
+          "win_probability": {
+            "low": 0.59,
+            "mid": 0.65,
+            "high": 0.71
+          }
+        },
+        {
+          "over": 16,
+          "bowler_id": "brandt",
+          "start_seconds": 4344,
+          "end_seconds": 4582,
+          "runs": 8,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.3,
+            "mid": 0.35,
+            "high": 0.41
+          },
+          "win_probability": {
+            "low": 0.64,
+            "mid": 0.69,
+            "high": 0.75
+          }
+        },
+        {
+          "over": 17,
+          "bowler_id": "sorel",
+          "start_seconds": 4582,
+          "end_seconds": 4842,
+          "runs": 11,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.3,
+            "mid": 0.35,
+            "high": 0.4
+          },
+          "win_probability": {
+            "low": 0.65,
+            "mid": 0.69,
+            "high": 0.74
+          }
+        },
+        {
+          "over": 18,
+          "bowler_id": "rook",
+          "start_seconds": 4842,
+          "end_seconds": 5104,
+          "runs": 7,
+          "wickets": 0,
+          "delays": [],
+          "penalty_risk": {
+            "low": 0.3,
+            "mid": 0.35,
+            "high": 0.39
+          },
+          "win_probability": {
+            "low": 0.79,
+            "mid": 0.83,
+            "high": 0.88
+          }
+        },
+        {
+          "over": 19,
+          "bowler_id": "brandt",
+          "start_seconds": 5104,
+          "end_seconds": 5556,
+          "runs": 15,
+          "wickets": 1,
+          "delays": [
+            {
+              "type": "wicket",
+              "seconds": 80
+            },
+            {
+              "type": "review",
+              "seconds": 103
+            }
+          ],
+          "penalty_risk": {
+            "low": 1,
+            "mid": 1,
+            "high": 1
+          },
+          "win_probability": {
+            "low": 0.8,
+            "mid": 0.84,
+            "high": 0.88
+          }
+        },
+        {
+          "over": 20,
+          "bowler_id": "okafor",
+          "start_seconds": 5556,
+          "end_seconds": 5919,
+          "runs": 7,
+          "wickets": 0,
+          "delays": [
+            {
+              "type": "review",
+              "seconds": 101
+            }
+          ],
+          "penalty_risk": {
+            "low": 1,
+            "mid": 1,
+            "high": 1
+          },
+          "win_probability": {
+            "low": 1,
+            "mid": 1,
+            "high": 1
+          }
+        }
+      ]
+    }
+  ]
+}

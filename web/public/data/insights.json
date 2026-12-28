@@ -1,0 +1,547 @@
+{
+  "schema_version": 1,
+  "is_sample": false,
+  "first_season": 2023,
+  "last_season": 2026,
+  "matches": 289,
+  "overs": 10450,
+  "night_matches": 238,
+  "by_over": [
+    {
+      "over": 1,
+      "pace": {
+        "mean": 7.38,
+        "low": 6.98,
+        "high": 7.79,
+        "overs": 512
+      },
+      "spin": null,
+      "spin_share": 0.082
+    },
+    {
+      "over": 2,
+      "pace": {
+        "mean": 9.32,
+        "low": 8.9,
+        "high": 9.75,
+        "overs": 525
+      },
+      "spin": null,
+      "spin_share": 0.067
+    },
+    {
+      "over": 3,
+      "pace": {
+        "mean": 9.96,
+        "low": 9.52,
+        "high": 10.4,
+        "overs": 509
+      },
+      "spin": {
+        "mean": 10.06,
+        "low": 8.44,
+        "high": 11.68,
+        "overs": 50
+      },
+      "spin_share": 0.089
+    },
+    {
+      "over": 4,
+      "pace": {
+        "mean": 10.1,
+        "low": 9.6,
+        "high": 10.59,
+        "overs": 475
+      },
+      "spin": {
+        "mean": 9.47,
+        "low": 8.55,
+        "high": 10.38,
+        "overs": 88
+      },
+      "spin_share": 0.156
+    },
+    {
+      "over": 5,
+      "pace": {
+        "mean": 9.92,
+        "low": 9.45,
+        "high": 10.4,
+        "overs": 420
+      },
+      "spin": {
+        "mean": 9.83,
+        "low": 9.0,
+        "high": 10.66,
+        "overs": 133
+      },
+      "spin_share": 0.241
+    },
+    {
+      "over": 6,
+      "pace": {
+        "mean": 10.27,
+        "low": 9.74,
+        "high": 10.8,
+        "overs": 408
+      },
+      "spin": {
+        "mean": 9.34,
+        "low": 8.56,
+        "high": 10.13,
+        "overs": 151
+      },
+      "spin_share": 0.27
+    },
+    {
+      "over": 7,
+      "pace": {
+        "mean": 8.64,
+        "low": 7.96,
+        "high": 9.32,
+        "overs": 161
+      },
+      "spin": {
+        "mean": 7.69,
+        "low": 7.28,
+        "high": 8.1,
+        "overs": 371
+      },
+      "spin_share": 0.697
+    },
+    {
+      "over": 8,
+      "pace": {
+        "mean": 9.37,
+        "low": 8.71,
+        "high": 10.02,
+        "overs": 197
+      },
+      "spin": {
+        "mean": 7.72,
+        "low": 7.29,
+        "high": 8.14,
+        "overs": 345
+      },
+      "spin_share": 0.637
+    },
+    {
+      "over": 9,
+      "pace": {
+        "mean": 9.05,
+        "low": 8.32,
+        "high": 9.79,
+        "overs": 165
+      },
+      "spin": {
+        "mean": 8.61,
+        "low": 8.18,
+        "high": 9.04,
+        "overs": 360
+      },
+      "spin_share": 0.686
+    },
+    {
+      "over": 10,
+      "pace": {
+        "mean": 8.75,
+        "low": 8.15,
+        "high": 9.36,
+        "overs": 204
+      },
+      "spin": {
+        "mean": 8.16,
+        "low": 7.68,
+        "high": 8.63,
+        "overs": 338
+      },
+      "spin_share": 0.624
+    },
+    {
+      "over": 11,
+      "pace": {
+        "mean": 9.72,
+        "low": 9.13,
+        "high": 10.3,
+        "overs": 238
+      },
+      "spin": {
+        "mean": 8.7,
+        "low": 8.16,
+        "high": 9.24,
+        "overs": 297
+      },
+      "spin_share": 0.555
+    },
+    {
+      "over": 12,
+      "pace": {
+        "mean": 9.5,
+        "low": 8.86,
+        "high": 10.14,
+        "overs": 247
+      },
+      "spin": {
+        "mean": 9.0,
+        "low": 8.42,
+        "high": 9.57,
+        "overs": 289
+      },
+      "spin_share": 0.539
+    },
+    {
+      "over": 13,
+      "pace": {
+        "mean": 9.88,
+        "low": 9.2,
+        "high": 10.56,
+        "overs": 266
+      },
+      "spin": {
+        "mean": 8.08,
+        "low": 7.48,
+        "high": 8.68,
+        "overs": 266
+      },
+      "spin_share": 0.5
+    },
+    {
+      "over": 14,
+      "pace": {
+        "mean": 9.52,
+        "low": 8.96,
+        "high": 10.08,
+        "overs": 278
+      },
+      "spin": {
+        "mean": 9.11,
+        "low": 8.53,
+        "high": 9.69,
+        "overs": 252
+      },
+      "spin_share": 0.475
+    },
+    {
+      "over": 15,
+      "pace": {
+        "mean": 9.27,
+        "low": 8.71,
+        "high": 9.83,
+        "overs": 311
+      },
+      "spin": {
+        "mean": 9.64,
+        "low": 8.93,
+        "high": 10.34,
+        "overs": 222
+      },
+      "spin_share": 0.417
+    },
+    {
+      "over": 16,
+      "pace": {
+        "mean": 10.29,
+        "low": 9.75,
+        "high": 10.82,
+        "overs": 344
+      },
+      "spin": {
+        "mean": 9.03,
+        "low": 8.19,
+        "high": 9.88,
+        "overs": 177
+      },
+      "spin_share": 0.34
+    },
+    {
+      "over": 17,
+      "pace": {
+        "mean": 10.16,
+        "low": 9.7,
+        "high": 10.62,
+        "overs": 368
+      },
+      "spin": {
+        "mean": 9.98,
+        "low": 9.11,
+        "high": 10.86,
+        "overs": 130
+      },
+      "spin_share": 0.261
+    },
+    {
+      "over": 18,
+      "pace": {
+        "mean": 10.74,
+        "low": 10.24,
+        "high": 11.25,
+        "overs": 409
+      },
+      "spin": {
+        "mean": 10.01,
+        "low": 8.69,
+        "high": 11.34,
+        "overs": 71
+      },
+      "spin_share": 0.148
+    },
+    {
+      "over": 19,
+      "pace": {
+        "mean": 11.31,
+        "low": 10.72,
+        "high": 11.89,
+        "overs": 399
+      },
+      "spin": null,
+      "spin_share": 0.074
+    },
+    {
+      "over": 20,
+      "pace": {
+        "mean": 12.2,
+        "low": 11.61,
+        "high": 12.8,
+        "overs": 338
+      },
+      "spin": null,
+      "spin_share": 0.056
+    }
+  ],
+  "by_dew": [
+    {
+      "label": "Dry",
+      "pace": {
+        "mean": 9.81,
+        "low": 9.57,
+        "high": 10.05,
+        "overs": 3469
+      },
+      "spin": {
+        "mean": 8.97,
+        "low": 8.64,
+        "high": 9.29,
+        "overs": 1695
+      }
+    },
+    {
+      "label": "Light",
+      "pace": {
+        "mean": 9.76,
+        "low": 9.04,
+        "high": 10.48,
+        "overs": 267
+      },
+      "spin": {
+        "mean": 8.1,
+        "low": 7.47,
+        "high": 8.74,
+        "overs": 162
+      }
+    },
+    {
+      "label": "Damp",
+      "pace": {
+        "mean": 9.78,
+        "low": 9.21,
+        "high": 10.35,
+        "overs": 671
+      },
+      "spin": {
+        "mean": 8.57,
+        "low": 7.96,
+        "high": 9.17,
+        "overs": 398
+      }
+    },
+    {
+      "label": "Heavy",
+      "pace": {
+        "mean": 9.9,
+        "low": 9.5,
+        "high": 10.3,
+        "overs": 1224
+      },
+      "spin": {
+        "mean": 8.32,
+        "low": 7.83,
+        "high": 8.81,
+        "overs": 698
+      }
+    }
+  ],
+  "by_season": [
+    {
+      "season": 2008,
+      "runs": {
+        "mean": 8.25,
+        "low": 7.95,
+        "high": 8.56,
+        "overs": 2093
+      }
+    },
+    {
+      "season": 2009,
+      "runs": {
+        "mean": 7.39,
+        "low": 7.13,
+        "high": 7.65,
+        "overs": 2082
+      }
+    },
+    {
+      "season": 2010,
+      "runs": {
+        "mean": 8.11,
+        "low": 7.83,
+        "high": 8.4,
+        "overs": 2301
+      }
+    },
+    {
+      "season": 2011,
+      "runs": {
+        "mean": 7.71,
+        "low": 7.46,
+        "high": 7.95,
+        "overs": 2630
+      }
+    },
+    {
+      "season": 2012,
+      "runs": {
+        "mean": 7.8,
+        "low": 7.53,
+        "high": 8.06,
+        "overs": 2849
+      }
+    },
+    {
+      "season": 2013,
+      "runs": {
+        "mean": 7.64,
+        "low": 7.38,
+        "high": 7.89,
+        "overs": 2910
+      }
+    },
+    {
+      "season": 2014,
+      "runs": {
+        "mean": 8.15,
+        "low": 7.84,
+        "high": 8.46,
+        "overs": 2258
+      }
+    },
+    {
+      "season": 2015,
+      "runs": {
+        "mean": 8.31,
+        "low": 8.03,
+        "high": 8.59,
+        "overs": 2127
+      }
+    },
+    {
+      "season": 2016,
+      "runs": {
+        "mean": 8.29,
+        "low": 8.04,
+        "high": 8.54,
+        "overs": 2140
+      }
+    },
+    {
+      "season": 2017,
+      "runs": {
+        "mean": 8.4,
+        "low": 8.09,
+        "high": 8.71,
+        "overs": 2185
+      }
+    },
+    {
+      "season": 2018,
+      "runs": {
+        "mean": 8.55,
+        "low": 8.25,
+        "high": 8.85,
+        "overs": 2198
+      }
+    },
+    {
+      "season": 2019,
+      "runs": {
+        "mean": 8.39,
+        "low": 8.07,
+        "high": 8.7,
+        "overs": 2287
+      }
+    },
+    {
+      "season": 2020,
+      "runs": {
+        "mean": 8.26,
+        "low": 8.0,
+        "high": 8.53,
+        "overs": 2319
+      }
+    },
+    {
+      "season": 2021,
+      "runs": {
+        "mean": 8.0,
+        "low": 7.67,
+        "high": 8.34,
+        "overs": 2295
+      }
+    },
+    {
+      "season": 2022,
+      "runs": {
+        "mean": 8.49,
+        "low": 8.24,
+        "high": 8.74,
+        "overs": 2837
+      }
+    },
+    {
+      "season": 2023,
+      "runs": {
+        "mean": 8.95,
+        "low": 8.64,
+        "high": 9.25,
+        "overs": 2767
+      }
+    },
+    {
+      "season": 2024,
+      "runs": {
+        "mean": 9.53,
+        "low": 9.17,
+        "high": 9.89,
+        "overs": 2694
+      }
+    },
+    {
+      "season": 2025,
+      "runs": {
+        "mean": 9.61,
+        "low": 9.31,
+        "high": 9.91,
+        "overs": 2689
+      }
+    },
+    {
+      "season": 2026,
+      "runs": {
+        "mean": 9.82,
+        "low": 9.48,
+        "high": 10.16,
+        "overs": 2712
+      }
+    }
+  ],
+  "times": null
+}

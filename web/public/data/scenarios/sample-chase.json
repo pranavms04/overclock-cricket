@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "is_sample": true,
+  "id": "sample-chase",
+  "title": "Defend 172 with eight overs left",
+  "batting_team": "Mesa Kites",
+  "bowling_team": "Harbour Lanterns",
+  "state": {
+    "scheduled_overs": 20,
+    "overs_completed": 12,
+    "runs": 98,
+    "wickets": 3,
+    "target": 173,
+    "elapsed_seconds": 3400,
+    "timeout_seconds_taken": 150,
+    "allowance_seconds": 0,
+    "last_bowler_id": "adeni",
+    "dew": 0.3
+  },
+  "model": {
+    "seconds_per_wicket": 75,
+    "runs_lost_per_wicket": 0.4,
+    "death_from_over": 17,
+    "dew_rise_per_over": 0.05,
+    "penalty_runs": 4,
+    "timeout_after_over": 16,
+    "uncertainty": {
+      "seconds": 7,
+      "runs": 0.5
+    }
+  },
+  "bowlers": [
+    {
+      "id": "ives",
+      "name": "R. Ives",
+      "type": "pace",
+      "overs_bowled": 3,
+      "seconds": {
+        "mean": 268,
+        "sd": 18
+      },
+      "runs": {
+        "mean": 7.6,
+        "sd": 3.4
+      },
+      "wickets": 0.34,
+      "dew_runs": 0.4,
+      "death_runs": 1
+    },
+    {
+      "id": "maro",
+      "name": "T. Maro",
+      "type": "pace",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 259,
+        "sd": 16
+      },
+      "runs": {
+        "mean": 8.4,
+        "sd": 3.8
+      },
+      "wickets": 0.28,
+      "dew_runs": 0.5,
+      "death_runs": 1.4
+    },
+    {
+      "id": "quill",
+      "name": "S. Quill",
+      "type": "pace",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 274,
+        "sd": 20
+      },
+      "runs": {
+        "mean": 8.1,
+        "sd": 3.6
+      },
+      "wickets": 0.32,
+      "dew_runs": 0.4,
+      "death_runs": 1.8
+    },
+    {
+      "id": "adeni",
+      "name": "K. Adeni",
+      "type": "spin",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 212,
+        "sd": 13
+      },
+      "runs": {
+        "mean": 7.2,
+        "sd": 3.3
+      },
+      "wickets": 0.26,
+      "dew_runs": 2.2,
+      "death_runs": 3
+    },
+    {
+      "id": "voss",
+      "name": "L. Voss",
+      "type": "spin",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 218,
+        "sd": 14
+      },
+      "runs": {
+        "mean": 7.8,
+        "sd": 3.9
+      },
+      "wickets": 0.3,
+      "dew_runs": 2.6,
+      "death_runs": 3.4
+    },
+    {
+      "id": "penn",
+      "name": "J. Penn",
+      "type": "pace",
+      "overs_bowled": 1,
+      "seconds": {
+        "mean": 251,
+        "sd": 17
+      },
+      "runs": {
+        "mean": 9.3,
+        "sd": 4.2
+      },
+      "wickets": 0.22,
+      "dew_runs": 0.6,
+      "death_runs": 2.2
+    }
+  ]
+}

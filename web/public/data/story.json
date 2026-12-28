@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "is_sample": true,
+  "over_seconds": {
+    "pace": 258,
+    "spin": 212
+  },
+  "lost_seconds": {
+    "walk_back": 84,
+    "field_change": 25,
+    "review": 95
+  }
+}

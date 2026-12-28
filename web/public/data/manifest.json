@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "is_sample": true,
+  "matches": [
+    {
+      "id": "gujarat-titans-v-royal-challengers-bengaluru-2026-05-31",
+      "title": "Gujarat Titans v Royal Challengers Bengaluru, 2026-05-31"
+    },
+    {
+      "id": "punjab-kings-v-mumbai-indians-2026-05-14",
+      "title": "Punjab Kings v Mumbai Indians, 2026-05-14"
+    },
+    {
+      "id": "mumbai-indians-v-sunrisers-hyderabad-2026-04-29",
+      "title": "Mumbai Indians v Sunrisers Hyderabad, 2026-04-29"
+    },
+    {
+      "id": "delhi-capitals-v-punjab-kings-2026-04-25",
+      "title": "Delhi Capitals v Punjab Kings, 2026-04-25"
+    },
+    {
+      "id": "gujarat-titans-v-delhi-capitals-2026-04-08",
+      "title": "Gujarat Titans v Delhi Capitals, 2026-04-08"
+    },
+    {
+      "id": "rajasthan-royals-v-gujarat-titans-2026-04-04",
+      "title": "Rajasthan Royals v Gujarat Titans, 2026-04-04"
+    },
+    {
+      "id": "sample-001",
+      "title": "Mesa Kites v Harbour Lanterns"
+    },
+    {
+      "id": "sample-002",
+      "title": "Mesa Kites v Harbour Lanterns, return match"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "gujarat-titans-2026-04-08",
+      "title": "Gujarat Titans defend 210 with eight overs left, 2026-04-08"
+    },
+    {
+      "id": "sample-chase",
+      "title": "Defend 172 with eight overs left"
+    }
+  ]
+}

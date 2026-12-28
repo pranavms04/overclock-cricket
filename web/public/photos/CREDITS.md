@@ -1,0 +1,14 @@
+# Photo credits
+
+| File                               | Source                                                                                                                                                               | Author      | Licence                                                   | Changes                                                                                         |
+| ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- | --------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| `stands.webp`, `stands-small.webp` | [Eden Park at Dusk, 2013](https://commons.wikimedia.org/wiki/File:Eden_Park_at_Dusk,_2013.jpg) ([original on Flickr](https://www.flickr.com/photos/kiwi/8457198163)) | Kiwi Flickr | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | Cropped, resized, sponsor boards blurred and darkened, top edge faded; mirrored in the 3D scene |
+| `ground-dusk.webp`                 | [MCG under lights](https://commons.wikimedia.org/wiki/File:MCG_under_lights.jpg)                                                                                     | Pattav2     | Public domain                                             | Cropped, resized, sponsor boards blurred and darkened                                           |
+| `ground-night.webp`                | [Trent Bridge at Night](https://commons.wikimedia.org/wiki/File:Trent_Bridge_at_Night.JPG)                                                                           | PaddyBriggs | Public domain                                             | Cropped, resized                                                                                |
+| `grass-*.webp`                     | [Leafy Grass](https://polyhaven.com/a/leafy_grass)                                                                                                                   | Poly Haven  | CC0                                                       | Resized, recoloured in the 3D scene                                                             |
+| `pitch-*.webp`                     | [Dry Mud Field 001](https://polyhaven.com/a/dry_mud_field_001)                                                                                                       | Poly Haven  | CC0                                                       | Resized, recoloured in the 3D scene                                                             |
+
+The photographers do not endorse this project. Rebuild with `scripts/prepare-photos.py`.
+
+`preview.jpg` and the pictures in `docs/screenshots/` show the 3D scene, so they include the Eden Park photo
+above, under the same licence.

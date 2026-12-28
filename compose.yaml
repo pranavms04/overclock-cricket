@@ -1,0 +1,25 @@
+# Local database and API. Both are reachable from this computer only.
+name: overclock
+services:
+  db:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_USER: overclock
+      POSTGRES_DB: overclock
+    env_file: api/.env # POSTGRES_PASSWORD, written by overclock-setup
+    ports: ["127.0.0.1:5432:5432"]
+    volumes: ["database:/var/lib/postgresql"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "overclock"]
+      interval: 2s
+      retries: 30
+  api:
+    build: { context: ., dockerfile: api/Dockerfile }
+    env_file: api/.env
+    environment:
+      OVERCLOCK_DB_HOST: db
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on:
+      db: { condition: service_healthy }
+volumes:
+  database:

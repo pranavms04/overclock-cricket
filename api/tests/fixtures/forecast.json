@@ -1,0 +1,2395 @@
+[
+ {
+  "name": "opening",
+  "cutoff_test": "start_of_20th",
+  "scenario": {
+   "schema_version": 1,
+   "is_sample": true,
+   "id": "sample-chase",
+   "title": "Defend 172 with eight overs left",
+   "batting_team": "Mesa Kites",
+   "bowling_team": "Harbour Lanterns",
+   "state": {
+    "scheduled_overs": 20,
+    "overs_completed": 12,
+    "runs": 98,
+    "wickets": 3,
+    "target": 173,
+    "elapsed_seconds": 3400,
+    "timeout_seconds_taken": 150,
+    "allowance_seconds": 0,
+    "last_bowler_id": "adeni",
+    "dew": 0.3
+   },
+   "model": {
+    "seconds_per_wicket": 75,
+    "runs_lost_per_wicket": 0.4,
+    "death_from_over": 17,
+    "dew_rise_per_over": 0.05,
+    "penalty_runs": 4,
+    "timeout_after_over": 16,
+    "uncertainty": {
+     "seconds": 7,
+     "runs": 0.5
+    }
+   },
+   "bowlers": [
+    {
+     "id": "ives",
+     "name": "R. Ives",
+     "type": "pace",
+     "overs_bowled": 3,
+     "seconds": {
+      "mean": 268,
+      "sd": 18
+     },
+     "runs": {
+      "mean": 7.6,
+      "sd": 3.4
+     },
+     "wickets": 0.34,
+     "dew_runs": 0.4,
+     "death_runs": 1
+    },
+    {
+     "id": "maro",
+     "name": "T. Maro",
+     "type": "pace",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 259,
+      "sd": 16
+     },
+     "runs": {
+      "mean": 8.4,
+      "sd": 3.8
+     },
+     "wickets": 0.28,
+     "dew_runs": 0.5,
+     "death_runs": 1.4
+    },
+    {
+     "id": "quill",
+     "name": "S. Quill",
+     "type": "pace",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 274,
+      "sd": 20
+     },
+     "runs": {
+      "mean": 8.1,
+      "sd": 3.6
+     },
+     "wickets": 0.32,
+     "dew_runs": 0.4,
+     "death_runs": 1.8
+    },
+    {
+     "id": "adeni",
+     "name": "K. Adeni",
+     "type": "spin",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 212,
+      "sd": 13
+     },
+     "runs": {
+      "mean": 7.2,
+      "sd": 3.3
+     },
+     "wickets": 0.26,
+     "dew_runs": 2.2,
+     "death_runs": 3
+    },
+    {
+     "id": "voss",
+     "name": "L. Voss",
+     "type": "spin",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 218,
+      "sd": 14
+     },
+     "runs": {
+      "mean": 7.8,
+      "sd": 3.9
+     },
+     "wickets": 0.3,
+     "dew_runs": 2.6,
+     "death_runs": 3.4
+    },
+    {
+     "id": "penn",
+     "name": "J. Penn",
+     "type": "pace",
+     "overs_bowled": 1,
+     "seconds": {
+      "mean": 251,
+      "sd": 17
+     },
+     "runs": {
+      "mean": 9.3,
+      "sd": 4.2
+     },
+     "wickets": 0.22,
+     "dew_runs": 0.6,
+     "death_runs": 2.2
+    }
+   ]
+  },
+  "options": [
+   {
+    "id": "voss",
+    "plan": [
+     "voss",
+     "adeni",
+     "voss",
+     "adeni",
+     "maro",
+     "ives",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 201,
+     "mid": 225,
+     "high": 302
+    },
+    "runs": {
+     "low": 4,
+     "mid": 9,
+     "high": 14
+    },
+    "penaltyRisk": {
+     "low": 0.16662999309265997,
+     "mid": 0.24559999999999998,
+     "high": 0.32457000690734
+    },
+    "winProbability": {
+     "low": 0.5279286646992629,
+     "mid": 0.6174999999999999,
+     "high": 0.707071335300737
+    }
+   },
+   {
+    "id": "quill",
+    "plan": [
+     "quill",
+     "voss",
+     "adeni",
+     "voss",
+     "maro",
+     "ives",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 253,
+     "mid": 286,
+     "high": 366
+    },
+    "runs": {
+     "low": 4,
+     "mid": 8,
+     "high": 13
+    },
+    "penaltyRisk": {
+     "low": 0.3414174277297165,
+     "mid": 0.44699999999999995,
+     "high": 0.5525825722702834
+    },
+    "winProbability": {
+     "low": 0.4862603460613694,
+     "mid": 0.573,
+     "high": 0.6597396539386304
+    }
+   },
+   {
+    "id": "penn",
+    "plan": [
+     "penn",
+     "adeni",
+     "quill",
+     "adeni",
+     "maro",
+     "ives",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 230,
+     "mid": 257,
+     "high": 327
+    },
+    "runs": {
+     "low": 4,
+     "mid": 9,
+     "high": 15
+    },
+    "penaltyRisk": {
+     "low": 0.3954138230736135,
+     "mid": 0.5012000000000001,
+     "high": 0.6069861769263867
+    },
+    "winProbability": {
+     "low": 0.4793300201900867,
+     "mid": 0.5637,
+     "high": 0.6480699798099133
+    }
+   },
+   {
+    "id": "maro",
+    "plan": [
+     "maro",
+     "voss",
+     "adeni",
+     "voss",
+     "quill",
+     "maro",
+     "ives",
+     "quill"
+    ],
+    "seconds": {
+     "low": 236,
+     "mid": 263,
+     "high": 339
+    },
+    "runs": {
+     "low": 4,
+     "mid": 8,
+     "high": 13
+    },
+    "penaltyRisk": {
+     "low": 0.3381881036236585,
+     "mid": 0.4417999999999999,
+     "high": 0.5454118963763414
+    },
+    "winProbability": {
+     "low": 0.47678571303616013,
+     "mid": 0.5589999999999999,
+     "high": 0.6412142869638398
+    }
+   },
+   {
+    "id": "ives",
+    "plan": [
+     "ives",
+     "voss",
+     "adeni",
+     "voss",
+     "maro",
+     "quill",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 247,
+     "mid": 276,
+     "high": 357
+    },
+    "runs": {
+     "low": 3,
+     "mid": 8,
+     "high": 12
+    },
+    "penaltyRisk": {
+     "low": 0.3350946562905106,
+     "mid": 0.44079999999999997,
+     "high": 0.5465053437094893
+    },
+    "winProbability": {
+     "low": 0.46352896495346574,
+     "mid": 0.5474,
+     "high": 0.6312710350465343
+    }
+   }
+  ]
+ },
+ {
+  "name": "end of 20th rule",
+  "cutoff_test": "end_of_20th",
+  "scenario": {
+   "schema_version": 1,
+   "is_sample": true,
+   "id": "sample-chase",
+   "title": "Defend 172 with eight overs left",
+   "batting_team": "Mesa Kites",
+   "bowling_team": "Harbour Lanterns",
+   "state": {
+    "scheduled_overs": 20,
+    "overs_completed": 12,
+    "runs": 98,
+    "wickets": 3,
+    "target": 173,
+    "elapsed_seconds": 3400,
+    "timeout_seconds_taken": 150,
+    "allowance_seconds": 0,
+    "last_bowler_id": "adeni",
+    "dew": 0.3
+   },
+   "model": {
+    "seconds_per_wicket": 75,
+    "runs_lost_per_wicket": 0.4,
+    "death_from_over": 17,
+    "dew_rise_per_over": 0.05,
+    "penalty_runs": 4,
+    "timeout_after_over": 16,
+    "uncertainty": {
+     "seconds": 7,
+     "runs": 0.5
+    }
+   },
+   "bowlers": [
+    {
+     "id": "ives",
+     "name": "R. Ives",
+     "type": "pace",
+     "overs_bowled": 3,
+     "seconds": {
+      "mean": 268,
+      "sd": 18
+     },
+     "runs": {
+      "mean": 7.6,
+      "sd": 3.4
+     },
+     "wickets": 0.34,
+     "dew_runs": 0.4,
+     "death_runs": 1
+    },
+    {
+     "id": "maro",
+     "name": "T. Maro",
+     "type": "pace",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 259,
+      "sd": 16
+     },
+     "runs": {
+      "mean": 8.4,
+      "sd": 3.8
+     },
+     "wickets": 0.28,
+     "dew_runs": 0.5,
+     "death_runs": 1.4
+    },
+    {
+     "id": "quill",
+     "name": "S. Quill",
+     "type": "pace",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 274,
+      "sd": 20
+     },
+     "runs": {
+      "mean": 8.1,
+      "sd": 3.6
+     },
+     "wickets": 0.32,
+     "dew_runs": 0.4,
+     "death_runs": 1.8
+    },
+    {
+     "id": "adeni",
+     "name": "K. Adeni",
+     "type": "spin",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 212,
+      "sd": 13
+     },
+     "runs": {
+      "mean": 7.2,
+      "sd": 3.3
+     },
+     "wickets": 0.26,
+     "dew_runs": 2.2,
+     "death_runs": 3
+    },
+    {
+     "id": "voss",
+     "name": "L. Voss",
+     "type": "spin",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 218,
+      "sd": 14
+     },
+     "runs": {
+      "mean": 7.8,
+      "sd": 3.9
+     },
+     "wickets": 0.3,
+     "dew_runs": 2.6,
+     "death_runs": 3.4
+    },
+    {
+     "id": "penn",
+     "name": "J. Penn",
+     "type": "pace",
+     "overs_bowled": 1,
+     "seconds": {
+      "mean": 251,
+      "sd": 17
+     },
+     "runs": {
+      "mean": 9.3,
+      "sd": 4.2
+     },
+     "wickets": 0.22,
+     "dew_runs": 0.6,
+     "death_runs": 2.2
+    }
+   ]
+  },
+  "options": [
+   {
+    "id": "voss",
+    "plan": [
+     "voss",
+     "adeni",
+     "quill",
+     "adeni",
+     "maro",
+     "ives",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 201,
+     "mid": 225,
+     "high": 302
+    },
+    "runs": {
+     "low": 4,
+     "mid": 9,
+     "high": 14
+    },
+    "penaltyRisk": {
+     "low": 0.899303426111619,
+     "mid": 0.9274000000000001,
+     "high": 0.9554965738883813
+    },
+    "winProbability": {
+     "low": 0.44576143398366075,
+     "mid": 0.5302000000000001,
+     "high": 0.6146385660163395
+    }
+   },
+   {
+    "id": "quill",
+    "plan": [
+     "quill",
+     "voss",
+     "adeni",
+     "voss",
+     "maro",
+     "ives",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 253,
+     "mid": 286,
+     "high": 366
+    },
+    "runs": {
+     "low": 4,
+     "mid": 8,
+     "high": 13
+    },
+    "penaltyRisk": {
+     "low": 0.8764910542086749,
+     "mid": 0.9082000000000002,
+     "high": 0.9399089457913256
+    },
+    "winProbability": {
+     "low": 0.4253700631017155,
+     "mid": 0.5029,
+     "high": 0.5804299368982846
+    }
+   },
+   {
+    "id": "penn",
+    "plan": [
+     "penn",
+     "adeni",
+     "quill",
+     "adeni",
+     "maro",
+     "ives",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 230,
+     "mid": 257,
+     "high": 327
+    },
+    "runs": {
+     "low": 4,
+     "mid": 9,
+     "high": 15
+    },
+    "penaltyRisk": {
+     "low": 0.8839097790544493,
+     "mid": 0.9160000000000004,
+     "high": 0.9480902209455514
+    },
+    "winProbability": {
+     "low": 0.41244503036304137,
+     "mid": 0.495,
+     "high": 0.5775549696369586
+    }
+   },
+   {
+    "id": "maro",
+    "plan": [
+     "maro",
+     "voss",
+     "adeni",
+     "voss",
+     "quill",
+     "maro",
+     "ives",
+     "quill"
+    ],
+    "seconds": {
+     "low": 236,
+     "mid": 263,
+     "high": 339
+    },
+    "runs": {
+     "low": 4,
+     "mid": 8,
+     "high": 13
+    },
+    "penaltyRisk": {
+     "low": 0.863866584509075,
+     "mid": 0.9016,
+     "high": 0.9393334154909249
+    },
+    "winProbability": {
+     "low": 0.410531916232228,
+     "mid": 0.48699999999999993,
+     "high": 0.5634680837677719
+    }
+   },
+   {
+    "id": "ives",
+    "plan": [
+     "ives",
+     "voss",
+     "adeni",
+     "voss",
+     "maro",
+     "quill",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 247,
+     "mid": 276,
+     "high": 357
+    },
+    "runs": {
+     "low": 3,
+     "mid": 8,
+     "high": 12
+    },
+    "penaltyRisk": {
+     "low": 0.8512533229451346,
+     "mid": 0.8918000000000001,
+     "high": 0.9323466770548657
+    },
+    "winProbability": {
+     "low": 0.3997785188046179,
+     "mid": 0.47519999999999996,
+     "high": 0.550621481195382
+    }
+   }
+  ]
+ },
+ {
+  "name": "wet and late",
+  "cutoff_test": "start_of_20th",
+  "scenario": {
+   "schema_version": 1,
+   "is_sample": true,
+   "id": "sample-chase",
+   "title": "Defend 172 with eight overs left",
+   "batting_team": "Mesa Kites",
+   "bowling_team": "Harbour Lanterns",
+   "state": {
+    "scheduled_overs": 20,
+    "overs_completed": 12,
+    "runs": 98,
+    "wickets": 3,
+    "target": 173,
+    "elapsed_seconds": 3700,
+    "timeout_seconds_taken": 150,
+    "allowance_seconds": 0,
+    "last_bowler_id": "adeni",
+    "dew": 0.9
+   },
+   "model": {
+    "seconds_per_wicket": 75,
+    "runs_lost_per_wicket": 0.4,
+    "death_from_over": 17,
+    "dew_rise_per_over": 0.05,
+    "penalty_runs": 4,
+    "timeout_after_over": 16,
+    "uncertainty": {
+     "seconds": 7,
+     "runs": 0.5
+    }
+   },
+   "bowlers": [
+    {
+     "id": "ives",
+     "name": "R. Ives",
+     "type": "pace",
+     "overs_bowled": 3,
+     "seconds": {
+      "mean": 268,
+      "sd": 18
+     },
+     "runs": {
+      "mean": 7.6,
+      "sd": 3.4
+     },
+     "wickets": 0.34,
+     "dew_runs": 0.4,
+     "death_runs": 1
+    },
+    {
+     "id": "maro",
+     "name": "T. Maro",
+     "type": "pace",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 259,
+      "sd": 16
+     },
+     "runs": {
+      "mean": 8.4,
+      "sd": 3.8
+     },
+     "wickets": 0.28,
+     "dew_runs": 0.5,
+     "death_runs": 1.4
+    },
+    {
+     "id": "quill",
+     "name": "S. Quill",
+     "type": "pace",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 274,
+      "sd": 20
+     },
+     "runs": {
+      "mean": 8.1,
+      "sd": 3.6
+     },
+     "wickets": 0.32,
+     "dew_runs": 0.4,
+     "death_runs": 1.8
+    },
+    {
+     "id": "adeni",
+     "name": "K. Adeni",
+     "type": "spin",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 212,
+      "sd": 13
+     },
+     "runs": {
+      "mean": 7.2,
+      "sd": 3.3
+     },
+     "wickets": 0.26,
+     "dew_runs": 2.2,
+     "death_runs": 3
+    },
+    {
+     "id": "voss",
+     "name": "L. Voss",
+     "type": "spin",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 218,
+      "sd": 14
+     },
+     "runs": {
+      "mean": 7.8,
+      "sd": 3.9
+     },
+     "wickets": 0.3,
+     "dew_runs": 2.6,
+     "death_runs": 3.4
+    },
+    {
+     "id": "penn",
+     "name": "J. Penn",
+     "type": "pace",
+     "overs_bowled": 1,
+     "seconds": {
+      "mean": 251,
+      "sd": 17
+     },
+     "runs": {
+      "mean": 9.3,
+      "sd": 4.2
+     },
+     "wickets": 0.22,
+     "dew_runs": 0.6,
+     "death_runs": 2.2
+    }
+   ]
+  },
+  "options": [
+   {
+    "id": "quill",
+    "plan": [
+     "quill",
+     "adeni",
+     "penn",
+     "adeni",
+     "maro",
+     "ives",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 253,
+     "mid": 286,
+     "high": 366
+    },
+    "runs": {
+     "low": 4,
+     "mid": 9,
+     "high": 13
+    },
+    "penaltyRisk": {
+     "low": 0.7935507878401462,
+     "mid": 0.842,
+     "high": 0.8904492121598537
+    },
+    "winProbability": {
+     "low": 0.27383062588858337,
+     "mid": 0.35419999999999996,
+     "high": 0.43456937411141655
+    }
+   },
+   {
+    "id": "penn",
+    "plan": [
+     "penn",
+     "adeni",
+     "quill",
+     "adeni",
+     "maro",
+     "ives",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 230,
+     "mid": 257,
+     "high": 327
+    },
+    "runs": {
+     "low": 4,
+     "mid": 10,
+     "high": 15
+    },
+    "penaltyRisk": {
+     "low": 0.7895442698200472,
+     "mid": 0.8408000000000001,
+     "high": 0.892055730179953
+    },
+    "winProbability": {
+     "low": 0.276224481952801,
+     "mid": 0.35290000000000005,
+     "high": 0.42957551804719907
+    }
+   },
+   {
+    "id": "voss",
+    "plan": [
+     "voss",
+     "adeni",
+     "quill",
+     "adeni",
+     "maro",
+     "ives",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 201,
+     "mid": 225,
+     "high": 302
+    },
+    "runs": {
+     "low": 5,
+     "mid": 10,
+     "high": 15
+    },
+    "penaltyRisk": {
+     "low": 0.778992503308012,
+     "mid": 0.8336,
+     "high": 0.8882074966919881
+    },
+    "winProbability": {
+     "low": 0.27346693614290546,
+     "mid": 0.3429,
+     "high": 0.4123330638570945
+    }
+   },
+   {
+    "id": "maro",
+    "plan": [
+     "maro",
+     "adeni",
+     "penn",
+     "adeni",
+     "quill",
+     "maro",
+     "ives",
+     "quill"
+    ],
+    "seconds": {
+     "low": 236,
+     "mid": 263,
+     "high": 339
+    },
+    "runs": {
+     "low": 4,
+     "mid": 9,
+     "high": 14
+    },
+    "penaltyRisk": {
+     "low": 0.7878686831101557,
+     "mid": 0.8320000000000001,
+     "high": 0.8761313168898445
+    },
+    "winProbability": {
+     "low": 0.2602784805350523,
+     "mid": 0.3379,
+     "high": 0.41552151946494764
+    }
+   },
+   {
+    "id": "ives",
+    "plan": [
+     "ives",
+     "adeni",
+     "penn",
+     "adeni",
+     "maro",
+     "quill",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 247,
+     "mid": 276,
+     "high": 357
+    },
+    "runs": {
+     "low": 4,
+     "mid": 8,
+     "high": 12
+    },
+    "penaltyRisk": {
+     "low": 0.7734806091362799,
+     "mid": 0.8220000000000003,
+     "high": 0.8705193908637207
+    },
+    "winProbability": {
+     "low": 0.24951362279293995,
+     "mid": 0.3295,
+     "high": 0.40948637720706005
+    }
+   }
+  ]
+ },
+ {
+  "name": "nine down",
+  "cutoff_test": "start_of_20th",
+  "scenario": {
+   "schema_version": 1,
+   "is_sample": true,
+   "id": "sample-chase",
+   "title": "Defend 172 with eight overs left",
+   "batting_team": "Mesa Kites",
+   "bowling_team": "Harbour Lanterns",
+   "state": {
+    "scheduled_overs": 20,
+    "overs_completed": 12,
+    "runs": 130,
+    "wickets": 9,
+    "target": 173,
+    "elapsed_seconds": 3400,
+    "timeout_seconds_taken": 150,
+    "allowance_seconds": 0,
+    "last_bowler_id": "adeni",
+    "dew": 0.3
+   },
+   "model": {
+    "seconds_per_wicket": 75,
+    "runs_lost_per_wicket": 0.4,
+    "death_from_over": 17,
+    "dew_rise_per_over": 0.05,
+    "penalty_runs": 4,
+    "timeout_after_over": 16,
+    "uncertainty": {
+     "seconds": 7,
+     "runs": 0.5
+    }
+   },
+   "bowlers": [
+    {
+     "id": "ives",
+     "name": "R. Ives",
+     "type": "pace",
+     "overs_bowled": 3,
+     "seconds": {
+      "mean": 268,
+      "sd": 18
+     },
+     "runs": {
+      "mean": 7.6,
+      "sd": 3.4
+     },
+     "wickets": 0.34,
+     "dew_runs": 0.4,
+     "death_runs": 1
+    },
+    {
+     "id": "maro",
+     "name": "T. Maro",
+     "type": "pace",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 259,
+      "sd": 16
+     },
+     "runs": {
+      "mean": 8.4,
+      "sd": 3.8
+     },
+     "wickets": 0.28,
+     "dew_runs": 0.5,
+     "death_runs": 1.4
+    },
+    {
+     "id": "quill",
+     "name": "S. Quill",
+     "type": "pace",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 274,
+      "sd": 20
+     },
+     "runs": {
+      "mean": 8.1,
+      "sd": 3.6
+     },
+     "wickets": 0.32,
+     "dew_runs": 0.4,
+     "death_runs": 1.8
+    },
+    {
+     "id": "adeni",
+     "name": "K. Adeni",
+     "type": "spin",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 212,
+      "sd": 13
+     },
+     "runs": {
+      "mean": 7.2,
+      "sd": 3.3
+     },
+     "wickets": 0.26,
+     "dew_runs": 2.2,
+     "death_runs": 3
+    },
+    {
+     "id": "voss",
+     "name": "L. Voss",
+     "type": "spin",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 218,
+      "sd": 14
+     },
+     "runs": {
+      "mean": 7.8,
+      "sd": 3.9
+     },
+     "wickets": 0.3,
+     "dew_runs": 2.6,
+     "death_runs": 3.4
+    },
+    {
+     "id": "penn",
+     "name": "J. Penn",
+     "type": "pace",
+     "overs_bowled": 1,
+     "seconds": {
+      "mean": 251,
+      "sd": 17
+     },
+     "runs": {
+      "mean": 9.3,
+      "sd": 4.2
+     },
+     "wickets": 0.22,
+     "dew_runs": 0.6,
+     "death_runs": 2.2
+    }
+   ]
+  },
+  "options": [
+   {
+    "id": "ives",
+    "plan": [
+     "ives",
+     "voss",
+     "adeni",
+     "voss",
+     "maro",
+     "quill",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 247,
+     "mid": 276,
+     "high": 350
+    },
+    "runs": {
+     "low": 3,
+     "mid": 8,
+     "high": 12
+    },
+    "penaltyRisk": {
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    "winProbability": {
+     "low": 0.7006521645190797,
+     "mid": 0.7167000000000001,
+     "high": 0.7327478354809205
+    }
+   },
+   {
+    "id": "quill",
+    "plan": [
+     "quill",
+     "voss",
+     "adeni",
+     "voss",
+     "maro",
+     "ives",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 253,
+     "mid": 286,
+     "high": 359
+    },
+    "runs": {
+     "low": 4,
+     "mid": 8,
+     "high": 13
+    },
+    "penaltyRisk": {
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    "winProbability": {
+     "low": 0.7005414562746468,
+     "mid": 0.7077000000000001,
+     "high": 0.7148585437253534
+    }
+   },
+   {
+    "id": "maro",
+    "plan": [
+     "maro",
+     "voss",
+     "adeni",
+     "voss",
+     "quill",
+     "maro",
+     "ives",
+     "quill"
+    ],
+    "seconds": {
+     "low": 236,
+     "mid": 263,
+     "high": 335
+    },
+    "runs": {
+     "low": 4,
+     "mid": 8,
+     "high": 13
+    },
+    "penaltyRisk": {
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    "winProbability": {
+     "low": 0.6981,
+     "mid": 0.6981,
+     "high": 0.6981
+    }
+   },
+   {
+    "id": "voss",
+    "plan": [
+     "voss",
+     "adeni",
+     "voss",
+     "adeni",
+     "maro",
+     "ives",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 201,
+     "mid": 225,
+     "high": 298
+    },
+    "runs": {
+     "low": 4,
+     "mid": 9,
+     "high": 14
+    },
+    "penaltyRisk": {
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    "winProbability": {
+     "low": 0.6750270848248561,
+     "mid": 0.6969000000000001,
+     "high": 0.7187729151751441
+    }
+   },
+   {
+    "id": "penn",
+    "plan": [
+     "penn",
+     "voss",
+     "adeni",
+     "voss",
+     "maro",
+     "ives",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 230,
+     "mid": 257,
+     "high": 325
+    },
+    "runs": {
+     "low": 4,
+     "mid": 9,
+     "high": 15
+    },
+    "penaltyRisk": {
+     "low": 0,
+     "mid": 0,
+     "high": 0
+    },
+    "winProbability": {
+     "low": 0.6715,
+     "mid": 0.6715,
+     "high": 0.6715
+    }
+   }
+  ]
+ },
+ {
+  "name": "extra time",
+  "cutoff_test": "start_of_20th",
+  "scenario": {
+   "schema_version": 1,
+   "is_sample": true,
+   "id": "sample-chase",
+   "title": "Defend 172 with eight overs left",
+   "batting_team": "Mesa Kites",
+   "bowling_team": "Harbour Lanterns",
+   "state": {
+    "scheduled_overs": 20,
+    "overs_completed": 12,
+    "runs": 98,
+    "wickets": 3,
+    "target": 173,
+    "elapsed_seconds": 3400,
+    "timeout_seconds_taken": 150,
+    "allowance_seconds": 240,
+    "last_bowler_id": null,
+    "dew": 0.3
+   },
+   "model": {
+    "seconds_per_wicket": 75,
+    "runs_lost_per_wicket": 0.4,
+    "death_from_over": 17,
+    "dew_rise_per_over": 0.05,
+    "penalty_runs": 4,
+    "timeout_after_over": 16,
+    "uncertainty": {
+     "seconds": 7,
+     "runs": 0.5
+    }
+   },
+   "bowlers": [
+    {
+     "id": "ives",
+     "name": "R. Ives",
+     "type": "pace",
+     "overs_bowled": 3,
+     "seconds": {
+      "mean": 268,
+      "sd": 18
+     },
+     "runs": {
+      "mean": 7.6,
+      "sd": 3.4
+     },
+     "wickets": 0.34,
+     "dew_runs": 0.4,
+     "death_runs": 1
+    },
+    {
+     "id": "maro",
+     "name": "T. Maro",
+     "type": "pace",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 259,
+      "sd": 16
+     },
+     "runs": {
+      "mean": 8.4,
+      "sd": 3.8
+     },
+     "wickets": 0.28,
+     "dew_runs": 0.5,
+     "death_runs": 1.4
+    },
+    {
+     "id": "quill",
+     "name": "S. Quill",
+     "type": "pace",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 274,
+      "sd": 20
+     },
+     "runs": {
+      "mean": 8.1,
+      "sd": 3.6
+     },
+     "wickets": 0.32,
+     "dew_runs": 0.4,
+     "death_runs": 1.8
+    },
+    {
+     "id": "adeni",
+     "name": "K. Adeni",
+     "type": "spin",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 212,
+      "sd": 13
+     },
+     "runs": {
+      "mean": 7.2,
+      "sd": 3.3
+     },
+     "wickets": 0.26,
+     "dew_runs": 2.2,
+     "death_runs": 3
+    },
+    {
+     "id": "voss",
+     "name": "L. Voss",
+     "type": "spin",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 218,
+      "sd": 14
+     },
+     "runs": {
+      "mean": 7.8,
+      "sd": 3.9
+     },
+     "wickets": 0.3,
+     "dew_runs": 2.6,
+     "death_runs": 3.4
+    },
+    {
+     "id": "penn",
+     "name": "J. Penn",
+     "type": "pace",
+     "overs_bowled": 1,
+     "seconds": {
+      "mean": 251,
+      "sd": 17
+     },
+     "runs": {
+      "mean": 9.3,
+      "sd": 4.2
+     },
+     "wickets": 0.22,
+     "dew_runs": 0.6,
+     "death_runs": 2.2
+    }
+   ]
+  },
+  "options": [
+   {
+    "id": "voss",
+    "plan": [
+     "voss",
+     "adeni",
+     "quill",
+     "adeni",
+     "maro",
+     "ives",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 201,
+     "mid": 225,
+     "high": 302
+    },
+    "runs": {
+     "low": 4,
+     "mid": 9,
+     "high": 14
+    },
+    "penaltyRisk": {
+     "low": 0.009493805614960115,
+     "mid": 0.026600000000000002,
+     "high": 0.04370619438503989
+    },
+    "winProbability": {
+     "low": 0.5811213872074212,
+     "mid": 0.6646,
+     "high": 0.7480786127925787
+    }
+   },
+   {
+    "id": "adeni",
+    "plan": [
+     "adeni",
+     "voss",
+     "adeni",
+     "quill",
+     "maro",
+     "ives",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 195,
+     "mid": 215,
+     "high": 290
+    },
+    "runs": {
+     "low": 4,
+     "mid": 8,
+     "high": 12
+    },
+    "penaltyRisk": {
+     "low": 0.014072769340744534,
+     "mid": 0.0252,
+     "high": 0.036327230659255465
+    },
+    "winProbability": {
+     "low": 0.5860014328181792,
+     "mid": 0.6629,
+     "high": 0.7397985671818209
+    }
+   },
+   {
+    "id": "quill",
+    "plan": [
+     "quill",
+     "voss",
+     "adeni",
+     "voss",
+     "maro",
+     "ives",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 253,
+     "mid": 286,
+     "high": 366
+    },
+    "runs": {
+     "low": 4,
+     "mid": 8,
+     "high": 13
+    },
+    "penaltyRisk": {
+     "low": 0.016145485625285963,
+     "mid": 0.030000000000000006,
+     "high": 0.04385451437471405
+    },
+    "winProbability": {
+     "low": 0.5527485403725073,
+     "mid": 0.6328999999999999,
+     "high": 0.7130514596274925
+    }
+   },
+   {
+    "id": "penn",
+    "plan": [
+     "penn",
+     "adeni",
+     "quill",
+     "adeni",
+     "maro",
+     "ives",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 230,
+     "mid": 257,
+     "high": 327
+    },
+    "runs": {
+     "low": 4,
+     "mid": 9,
+     "high": 15
+    },
+    "penaltyRisk": {
+     "low": 0.019643059857091586,
+     "mid": 0.040600000000000004,
+     "high": 0.061556940142908426
+    },
+    "winProbability": {
+     "low": 0.5493922194734105,
+     "mid": 0.6321,
+     "high": 0.7148077805265894
+    }
+   },
+   {
+    "id": "maro",
+    "plan": [
+     "maro",
+     "voss",
+     "adeni",
+     "voss",
+     "quill",
+     "maro",
+     "ives",
+     "quill"
+    ],
+    "seconds": {
+     "low": 236,
+     "mid": 263,
+     "high": 339
+    },
+    "runs": {
+     "low": 4,
+     "mid": 8,
+     "high": 13
+    },
+    "penaltyRisk": {
+     "low": 0.016010086465096815,
+     "mid": 0.029000000000000005,
+     "high": 0.041989913534903195
+    },
+    "winProbability": {
+     "low": 0.5397105815633443,
+     "mid": 0.6177,
+     "high": 0.6956894184366558
+    }
+   },
+   {
+    "id": "ives",
+    "plan": [
+     "ives",
+     "voss",
+     "adeni",
+     "voss",
+     "maro",
+     "quill",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 247,
+     "mid": 276,
+     "high": 357
+    },
+    "runs": {
+     "low": 3,
+     "mid": 8,
+     "high": 12
+    },
+    "penaltyRisk": {
+     "low": 0.014789665239172326,
+     "mid": 0.029000000000000005,
+     "high": 0.04321033476082768
+    },
+    "winProbability": {
+     "low": 0.5237737326901901,
+     "mid": 0.6075999999999999,
+     "high": 0.6914262673098097
+    }
+   }
+  ]
+ },
+ {
+  "name": "five left, time-out taken",
+  "cutoff_test": "start_of_20th",
+  "scenario": {
+   "schema_version": 1,
+   "is_sample": true,
+   "id": "sample-chase",
+   "title": "Defend 172 with eight overs left",
+   "batting_team": "Mesa Kites",
+   "bowling_team": "Harbour Lanterns",
+   "state": {
+    "scheduled_overs": 20,
+    "overs_completed": 15,
+    "runs": 120,
+    "wickets": 3,
+    "target": 173,
+    "elapsed_seconds": 4350,
+    "timeout_seconds_taken": 300,
+    "allowance_seconds": 0,
+    "last_bowler_id": "adeni",
+    "dew": 0.3
+   },
+   "model": {
+    "seconds_per_wicket": 75,
+    "runs_lost_per_wicket": 0.4,
+    "death_from_over": 17,
+    "dew_rise_per_over": 0.05,
+    "penalty_runs": 4,
+    "timeout_after_over": 16,
+    "uncertainty": {
+     "seconds": 7,
+     "runs": 0.5
+    }
+   },
+   "bowlers": [
+    {
+     "id": "ives",
+     "name": "R. Ives",
+     "type": "pace",
+     "overs_bowled": 3,
+     "seconds": {
+      "mean": 268,
+      "sd": 18
+     },
+     "runs": {
+      "mean": 7.6,
+      "sd": 3.4
+     },
+     "wickets": 0.34,
+     "dew_runs": 0.4,
+     "death_runs": 1
+    },
+    {
+     "id": "maro",
+     "name": "T. Maro",
+     "type": "pace",
+     "overs_bowled": 3,
+     "seconds": {
+      "mean": 259,
+      "sd": 16
+     },
+     "runs": {
+      "mean": 8.4,
+      "sd": 3.8
+     },
+     "wickets": 0.28,
+     "dew_runs": 0.5,
+     "death_runs": 1.4
+    },
+    {
+     "id": "quill",
+     "name": "S. Quill",
+     "type": "pace",
+     "overs_bowled": 3,
+     "seconds": {
+      "mean": 274,
+      "sd": 20
+     },
+     "runs": {
+      "mean": 8.1,
+      "sd": 3.6
+     },
+     "wickets": 0.32,
+     "dew_runs": 0.4,
+     "death_runs": 1.8
+    },
+    {
+     "id": "adeni",
+     "name": "K. Adeni",
+     "type": "spin",
+     "overs_bowled": 3,
+     "seconds": {
+      "mean": 212,
+      "sd": 13
+     },
+     "runs": {
+      "mean": 7.2,
+      "sd": 3.3
+     },
+     "wickets": 0.26,
+     "dew_runs": 2.2,
+     "death_runs": 3
+    },
+    {
+     "id": "voss",
+     "name": "L. Voss",
+     "type": "spin",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 218,
+      "sd": 14
+     },
+     "runs": {
+      "mean": 7.8,
+      "sd": 3.9
+     },
+     "wickets": 0.3,
+     "dew_runs": 2.6,
+     "death_runs": 3.4
+    },
+    {
+     "id": "penn",
+     "name": "J. Penn",
+     "type": "pace",
+     "overs_bowled": 1,
+     "seconds": {
+      "mean": 251,
+      "sd": 17
+     },
+     "runs": {
+      "mean": 9.3,
+      "sd": 4.2
+     },
+     "wickets": 0.22,
+     "dew_runs": 0.6,
+     "death_runs": 2.2
+    }
+   ]
+  },
+  "options": [
+   {
+    "id": "voss",
+    "plan": [
+     "voss",
+     "adeni",
+     "maro",
+     "ives",
+     "quill"
+    ],
+    "seconds": {
+     "low": 201,
+     "mid": 225,
+     "high": 302
+    },
+    "runs": {
+     "low": 4,
+     "mid": 9,
+     "high": 14
+    },
+    "penaltyRisk": {
+     "low": 0.3097012505724095,
+     "mid": 0.39180000000000004,
+     "high": 0.4738987494275906
+    },
+    "winProbability": {
+     "low": 0.5564455017883861,
+     "mid": 0.6238999999999999,
+     "high": 0.6913544982116137
+    }
+   },
+   {
+    "id": "penn",
+    "plan": [
+     "penn",
+     "adeni",
+     "maro",
+     "ives",
+     "quill"
+    ],
+    "seconds": {
+     "low": 230,
+     "mid": 257,
+     "high": 327
+    },
+    "runs": {
+     "low": 4,
+     "mid": 9,
+     "high": 15
+    },
+    "penaltyRisk": {
+     "low": 0.42762846292244594,
+     "mid": 0.5158,
+     "high": 0.6039715370775541
+    },
+    "winProbability": {
+     "low": 0.4951170927513076,
+     "mid": 0.5607000000000001,
+     "high": 0.6262829072486925
+    }
+   },
+   {
+    "id": "quill",
+    "plan": [
+     "quill",
+     "voss",
+     "adeni",
+     "maro",
+     "ives"
+    ],
+    "seconds": {
+     "low": 253,
+     "mid": 286,
+     "high": 366
+    },
+    "runs": {
+     "low": 4,
+     "mid": 8,
+     "high": 13
+    },
+    "penaltyRisk": {
+     "low": 0.31998665586248465,
+     "mid": 0.41080000000000005,
+     "high": 0.5016133441375155
+    },
+    "winProbability": {
+     "low": 0.47148472862234525,
+     "mid": 0.5409,
+     "high": 0.6103152713776548
+    }
+   },
+   {
+    "id": "maro",
+    "plan": [
+     "maro",
+     "voss",
+     "adeni",
+     "ives",
+     "quill"
+    ],
+    "seconds": {
+     "low": 236,
+     "mid": 263,
+     "high": 339
+    },
+    "runs": {
+     "low": 4,
+     "mid": 8,
+     "high": 13
+    },
+    "penaltyRisk": {
+     "low": 0.2984982229200242,
+     "mid": 0.38079999999999997,
+     "high": 0.46310177707997574
+    },
+    "winProbability": {
+     "low": 0.45515956021909826,
+     "mid": 0.5295000000000001,
+     "high": 0.6038404397809018
+    }
+   },
+   {
+    "id": "ives",
+    "plan": [
+     "ives",
+     "voss",
+     "adeni",
+     "maro",
+     "quill"
+    ],
+    "seconds": {
+     "low": 247,
+     "mid": 276,
+     "high": 357
+    },
+    "runs": {
+     "low": 3,
+     "mid": 8,
+     "high": 12
+    },
+    "penaltyRisk": {
+     "low": 0.2991646348270488,
+     "mid": 0.38560000000000005,
+     "high": 0.4720353651729513
+    },
+    "winProbability": {
+     "low": 0.4353957719985396,
+     "mid": 0.5087999999999999,
+     "high": 0.5822042280014602
+    }
+   }
+  ]
+ },
+ {
+  "name": "last over, already late",
+  "cutoff_test": "start_of_20th",
+  "scenario": {
+   "schema_version": 1,
+   "is_sample": true,
+   "id": "sample-chase",
+   "title": "Defend 172 with eight overs left",
+   "batting_team": "Mesa Kites",
+   "bowling_team": "Harbour Lanterns",
+   "state": {
+    "scheduled_overs": 20,
+    "overs_completed": 19,
+    "runs": 158,
+    "wickets": 3,
+    "target": 173,
+    "elapsed_seconds": 5420,
+    "timeout_seconds_taken": 150,
+    "allowance_seconds": 0,
+    "last_bowler_id": "ives",
+    "dew": 0.3
+   },
+   "model": {
+    "seconds_per_wicket": 75,
+    "runs_lost_per_wicket": 0.4,
+    "death_from_over": 17,
+    "dew_rise_per_over": 0.05,
+    "penalty_runs": 4,
+    "timeout_after_over": 16,
+    "uncertainty": {
+     "seconds": 7,
+     "runs": 0.5
+    }
+   },
+   "bowlers": [
+    {
+     "id": "ives",
+     "name": "R. Ives",
+     "type": "pace",
+     "overs_bowled": 4,
+     "seconds": {
+      "mean": 268,
+      "sd": 18
+     },
+     "runs": {
+      "mean": 7.6,
+      "sd": 3.4
+     },
+     "wickets": 0.34,
+     "dew_runs": 0.4,
+     "death_runs": 1
+    },
+    {
+     "id": "maro",
+     "name": "T. Maro",
+     "type": "pace",
+     "overs_bowled": 3,
+     "seconds": {
+      "mean": 259,
+      "sd": 16
+     },
+     "runs": {
+      "mean": 8.4,
+      "sd": 3.8
+     },
+     "wickets": 0.28,
+     "dew_runs": 0.5,
+     "death_runs": 1.4
+    },
+    {
+     "id": "quill",
+     "name": "S. Quill",
+     "type": "pace",
+     "overs_bowled": 3,
+     "seconds": {
+      "mean": 274,
+      "sd": 20
+     },
+     "runs": {
+      "mean": 8.1,
+      "sd": 3.6
+     },
+     "wickets": 0.32,
+     "dew_runs": 0.4,
+     "death_runs": 1.8
+    },
+    {
+     "id": "adeni",
+     "name": "K. Adeni",
+     "type": "spin",
+     "overs_bowled": 4,
+     "seconds": {
+      "mean": 212,
+      "sd": 13
+     },
+     "runs": {
+      "mean": 7.2,
+      "sd": 3.3
+     },
+     "wickets": 0.26,
+     "dew_runs": 2.2,
+     "death_runs": 3
+    },
+    {
+     "id": "voss",
+     "name": "L. Voss",
+     "type": "spin",
+     "overs_bowled": 3,
+     "seconds": {
+      "mean": 218,
+      "sd": 14
+     },
+     "runs": {
+      "mean": 7.8,
+      "sd": 3.9
+     },
+     "wickets": 0.3,
+     "dew_runs": 2.6,
+     "death_runs": 3.4
+    },
+    {
+     "id": "penn",
+     "name": "J. Penn",
+     "type": "pace",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 251,
+      "sd": 17
+     },
+     "runs": {
+      "mean": 9.3,
+      "sd": 4.2
+     },
+     "wickets": 0.22,
+     "dew_runs": 0.6,
+     "death_runs": 2.2
+    }
+   ]
+  },
+  "options": [
+   {
+    "id": "maro",
+    "plan": [
+     "maro"
+    ],
+    "seconds": {
+     "low": 236,
+     "mid": 263,
+     "high": 339
+    },
+    "runs": {
+     "low": 9,
+     "mid": 14,
+     "high": 19
+    },
+    "penaltyRisk": {
+     "low": 1,
+     "mid": 1,
+     "high": 1
+    },
+    "winProbability": {
+     "low": 0.4622471939693951,
+     "mid": 0.5166000000000001,
+     "high": 0.5709528060306049
+    }
+   },
+   {
+    "id": "quill",
+    "plan": [
+     "quill"
+    ],
+    "seconds": {
+     "low": 253,
+     "mid": 286,
+     "high": 366
+    },
+    "runs": {
+     "low": 9,
+     "mid": 14,
+     "high": 19
+    },
+    "penaltyRisk": {
+     "low": 1,
+     "mid": 1,
+     "high": 1
+    },
+    "winProbability": {
+     "low": 0.4404352053907875,
+     "mid": 0.4856,
+     "high": 0.5307647946092124
+    }
+   },
+   {
+    "id": "penn",
+    "plan": [
+     "penn"
+    ],
+    "seconds": {
+     "low": 230,
+     "mid": 257,
+     "high": 327
+    },
+    "runs": {
+     "low": 10,
+     "mid": 15,
+     "high": 21
+    },
+    "penaltyRisk": {
+     "low": 1,
+     "mid": 1,
+     "high": 1
+    },
+    "winProbability": {
+     "low": 0.3354633255822613,
+     "mid": 0.37059999999999993,
+     "high": 0.4057366744177386
+    }
+   },
+   {
+    "id": "voss",
+    "plan": [
+     "voss"
+    ],
+    "seconds": {
+     "low": 201,
+     "mid": 225,
+     "high": 302
+    },
+    "runs": {
+     "low": 11,
+     "mid": 16,
+     "high": 21
+    },
+    "penaltyRisk": {
+     "low": 1,
+     "mid": 1,
+     "high": 1
+    },
+    "winProbability": {
+     "low": 0.27214464588074017,
+     "mid": 0.31499999999999995,
+     "high": 0.3578553541192597
+    }
+   }
+  ]
+ },
+ {
+  "name": "shortened innings",
+  "cutoff_test": "start_of_20th",
+  "scenario": {
+   "schema_version": 1,
+   "is_sample": true,
+   "id": "sample-chase",
+   "title": "Defend 172 with eight overs left",
+   "batting_team": "Mesa Kites",
+   "bowling_team": "Harbour Lanterns",
+   "state": {
+    "scheduled_overs": 16,
+    "overs_completed": 12,
+    "runs": 98,
+    "wickets": 3,
+    "target": 140,
+    "elapsed_seconds": 3300,
+    "timeout_seconds_taken": 150,
+    "allowance_seconds": 0,
+    "last_bowler_id": "adeni",
+    "dew": 0.3
+   },
+   "model": {
+    "seconds_per_wicket": 75,
+    "runs_lost_per_wicket": 0.4,
+    "death_from_over": 17,
+    "dew_rise_per_over": 0.05,
+    "penalty_runs": 4,
+    "timeout_after_over": 13,
+    "uncertainty": {
+     "seconds": 0,
+     "runs": 0
+    }
+   },
+   "bowlers": [
+    {
+     "id": "ives",
+     "name": "R. Ives",
+     "type": "pace",
+     "overs_bowled": 3,
+     "seconds": {
+      "mean": 268,
+      "sd": 18
+     },
+     "runs": {
+      "mean": 7.6,
+      "sd": 3.4
+     },
+     "wickets": 0.34,
+     "dew_runs": 0.4,
+     "death_runs": 1
+    },
+    {
+     "id": "maro",
+     "name": "T. Maro",
+     "type": "pace",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 259,
+      "sd": 16
+     },
+     "runs": {
+      "mean": 8.4,
+      "sd": 3.8
+     },
+     "wickets": 0.28,
+     "dew_runs": 0.5,
+     "death_runs": 1.4
+    },
+    {
+     "id": "quill",
+     "name": "S. Quill",
+     "type": "pace",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 274,
+      "sd": 20
+     },
+     "runs": {
+      "mean": 8.1,
+      "sd": 3.6
+     },
+     "wickets": 0.32,
+     "dew_runs": 0.4,
+     "death_runs": 1.8
+    },
+    {
+     "id": "adeni",
+     "name": "K. Adeni",
+     "type": "spin",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 212,
+      "sd": 13
+     },
+     "runs": {
+      "mean": 7.2,
+      "sd": 3.3
+     },
+     "wickets": 0.26,
+     "dew_runs": 2.2,
+     "death_runs": 3
+    },
+    {
+     "id": "voss",
+     "name": "L. Voss",
+     "type": "spin",
+     "overs_bowled": 2,
+     "seconds": {
+      "mean": 218,
+      "sd": 14
+     },
+     "runs": {
+      "mean": 7.8,
+      "sd": 3.9
+     },
+     "wickets": 0.3,
+     "dew_runs": 2.6,
+     "death_runs": 3.4
+    },
+    {
+     "id": "penn",
+     "name": "J. Penn",
+     "type": "pace",
+     "overs_bowled": 1,
+     "seconds": {
+      "mean": 251,
+      "sd": 17
+     },
+     "runs": {
+      "mean": 9.3,
+      "sd": 4.2
+     },
+     "wickets": 0.22,
+     "dew_runs": 0.6,
+     "death_runs": 2.2
+    }
+   ]
+  },
+  "options": [
+   {
+    "id": "ives",
+    "plan": [
+     "ives",
+     "adeni",
+     "quill",
+     "adeni"
+    ],
+    "seconds": {
+     "low": 249,
+     "mid": 277,
+     "high": 357
+    },
+    "runs": {
+     "low": 3,
+     "mid": 8,
+     "high": 12
+    },
+    "penaltyRisk": {
+     "low": 0.07632280151468473,
+     "mid": 0.09300000000000001,
+     "high": 0.10967719848531529
+    },
+    "winProbability": {
+     "low": 0.9122999999999999,
+     "mid": 0.9122999999999999,
+     "high": 0.9122999999999999
+    }
+   },
+   {
+    "id": "quill",
+    "plan": [
+     "quill",
+     "adeni",
+     "ives",
+     "adeni"
+    ],
+    "seconds": {
+     "low": 253,
+     "mid": 283,
+     "high": 363
+    },
+    "runs": {
+     "low": 4,
+     "mid": 8,
+     "high": 13
+    },
+    "penaltyRisk": {
+     "low": 0.08797749801176522,
+     "mid": 0.09120000000000002,
+     "high": 0.09442250198823482
+    },
+    "winProbability": {
+     "low": 0.9118000000000002,
+     "mid": 0.9118000000000002,
+     "high": 0.9118000000000002
+    }
+   },
+   {
+    "id": "voss",
+    "plan": [
+     "voss",
+     "adeni",
+     "ives",
+     "adeni"
+    ],
+    "seconds": {
+     "low": 203,
+     "mid": 224,
+     "high": 301
+    },
+    "runs": {
+     "low": 4,
+     "mid": 9,
+     "high": 14
+    },
+    "penaltyRisk": {
+     "low": 0.028522624958912123,
+     "mid": 0.033400000000000006,
+     "high": 0.038277375041087885
+    },
+    "winProbability": {
+     "low": 0.9044999999999999,
+     "mid": 0.9044999999999999,
+     "high": 0.9044999999999999
+    }
+   },
+   {
+    "id": "maro",
+    "plan": [
+     "maro",
+     "adeni",
+     "ives",
+     "adeni"
+    ],
+    "seconds": {
+     "low": 242,
+     "mid": 265,
+     "high": 342
+    },
+    "runs": {
+     "low": 4,
+     "mid": 8,
+     "high": 13
+    },
+    "penaltyRisk": {
+     "low": 0.06027521676088445,
+     "mid": 0.06460000000000003,
+     "high": 0.06892478323911562
+    },
+    "winProbability": {
+     "low": 0.9022,
+     "mid": 0.9022,
+     "high": 0.9022
+    }
+   },
+   {
+    "id": "penn",
+    "plan": [
+     "penn",
+     "adeni",
+     "ives",
+     "adeni"
+    ],
+    "seconds": {
+     "low": 232,
+     "mid": 256,
+     "high": 327
+    },
+    "runs": {
+     "low": 4,
+     "mid": 9,
+     "high": 15
+    },
+    "penaltyRisk": {
+     "low": 0.03371648861142867,
+     "mid": 0.04540000000000001,
+     "high": 0.05708351138857135
+    },
+    "winProbability": {
+     "low": 0.8720000000000001,
+     "mid": 0.8720000000000001,
+     "high": 0.8720000000000001
+    }
+   }
+  ]
+ }
+]

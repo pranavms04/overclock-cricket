@@ -1,0 +1,1789 @@
+{
+  "schema_version": 1,
+  "is_sample": false,
+  "id": "gujarat-titans-v-delhi-capitals-2026-04-08",
+  "title": "Gujarat Titans v Delhi Capitals, 2026-04-08",
+  "venue": "Arun Jaitley Stadium",
+  "innings": [
+    {
+      "number": 1,
+      "batting_team": "Gujarat Titans",
+      "bowling_team": "Delhi Capitals",
+      "scheduled_overs": 20,
+      "allowance_seconds": 0,
+      "target": null,
+      "bowlers": [
+        {
+          "id": "mukesh-kumar",
+          "name": "Mukesh Kumar",
+          "type": "pace"
+        },
+        {
+          "id": "l-ngidi",
+          "name": "L Ngidi",
+          "type": "pace"
+        },
+        {
+          "id": "ar-patel",
+          "name": "AR Patel",
+          "type": "spin"
+        },
+        {
+          "id": "kuldeep-yadav",
+          "name": "Kuldeep Yadav",
+          "type": "spin"
+        },
+        {
+          "id": "t-natarajan",
+          "name": "T Natarajan",
+          "type": "pace"
+        },
+        {
+          "id": "v-nigam",
+          "name": "V Nigam",
+          "type": "spin"
+        }
+      ],
+      "overs": [
+        {
+          "over": 1,
+          "bowler_id": "mukesh-kumar",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 11,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.46,
+            "mid": 0.479,
+            "high": 0.493
+          }
+        },
+        {
+          "over": 2,
+          "bowler_id": "l-ngidi",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 7,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.472,
+            "mid": 0.492,
+            "high": 0.512
+          }
+        },
+        {
+          "over": 3,
+          "bowler_id": "mukesh-kumar",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 9,
+          "wickets": 1,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": true
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 6,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.536,
+            "mid": 0.551,
+            "high": 0.566
+          }
+        },
+        {
+          "over": 4,
+          "bowler_id": "ar-patel",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 13,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 6,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.504,
+            "mid": 0.518,
+            "high": 0.536
+          }
+        },
+        {
+          "over": 5,
+          "bowler_id": "mukesh-kumar",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 23,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 6,
+              "wicket": false
+            },
+            {
+              "runs": 6,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 6,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.36,
+            "mid": 0.389,
+            "high": 0.421
+          }
+        },
+        {
+          "over": 6,
+          "bowler_id": "l-ngidi",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 5,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.406,
+            "mid": 0.428,
+            "high": 0.449
+          }
+        },
+        {
+          "over": 7,
+          "bowler_id": "ar-patel",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 9,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 2,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.392,
+            "mid": 0.414,
+            "high": 0.434
+          }
+        },
+        {
+          "over": 8,
+          "bowler_id": "kuldeep-yadav",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 8,
+          "wickets": 1,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": true
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.427,
+            "mid": 0.456,
+            "high": 0.485
+          }
+        },
+        {
+          "over": 9,
+          "bowler_id": "t-natarajan",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 5,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.461,
+            "mid": 0.48,
+            "high": 0.502
+          }
+        },
+        {
+          "over": 10,
+          "bowler_id": "kuldeep-yadav",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 11,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 6,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.43,
+            "mid": 0.451,
+            "high": 0.473
+          }
+        },
+        {
+          "over": 11,
+          "bowler_id": "t-natarajan",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 9,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.424,
+            "mid": 0.444,
+            "high": 0.465
+          }
+        },
+        {
+          "over": 12,
+          "bowler_id": "v-nigam",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 23,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 5,
+              "wicket": false
+            },
+            {
+              "runs": 6,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 6,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.294,
+            "mid": 0.32,
+            "high": 0.344
+          }
+        },
+        {
+          "over": 13,
+          "bowler_id": "kuldeep-yadav",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 9,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 6,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.29,
+            "mid": 0.315,
+            "high": 0.338
+          }
+        },
+        {
+          "over": 14,
+          "bowler_id": "ar-patel",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 10,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.278,
+            "mid": 0.304,
+            "high": 0.323
+          }
+        },
+        {
+          "over": 15,
+          "bowler_id": "l-ngidi",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 9,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.272,
+            "mid": 0.299,
+            "high": 0.315
+          }
+        },
+        {
+          "over": 16,
+          "bowler_id": "t-natarajan",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 7,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.281,
+            "mid": 0.311,
+            "high": 0.328
+          }
+        },
+        {
+          "over": 17,
+          "bowler_id": "kuldeep-yadav",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 14,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 6,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 6,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.243,
+            "mid": 0.273,
+            "high": 0.292
+          }
+        },
+        {
+          "over": 18,
+          "bowler_id": "l-ngidi",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 3,
+          "wickets": 1,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": true
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.318,
+            "mid": 0.348,
+            "high": 0.364
+          }
+        },
+        {
+          "over": 19,
+          "bowler_id": "t-natarajan",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 13,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 6,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.284,
+            "mid": 0.317,
+            "high": 0.336
+          }
+        },
+        {
+          "over": 20,
+          "bowler_id": "mukesh-kumar",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 12,
+          "wickets": 1,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 6,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": true
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.351,
+            "mid": 0.374,
+            "high": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "batting_team": "Delhi Capitals",
+      "bowling_team": "Gujarat Titans",
+      "scheduled_overs": 20,
+      "allowance_seconds": 0,
+      "target": 211,
+      "bowlers": [
+        {
+          "id": "mohammed-siraj",
+          "name": "Mohammed Siraj",
+          "type": "pace"
+        },
+        {
+          "id": "k-rabada",
+          "name": "K Rabada",
+          "type": "pace"
+        },
+        {
+          "id": "rashid-khan",
+          "name": "Rashid Khan",
+          "type": "spin"
+        },
+        {
+          "id": "ashok-sharma",
+          "name": "Ashok Sharma",
+          "type": "pace"
+        },
+        {
+          "id": "m-prasidh-krishna",
+          "name": "M Prasidh Krishna",
+          "type": "pace"
+        },
+        {
+          "id": "washington-sundar",
+          "name": "Washington Sundar",
+          "type": "spin"
+        }
+      ],
+      "overs": [
+        {
+          "over": 1,
+          "bowler_id": "mohammed-siraj",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 14,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.527,
+            "mid": 0.549,
+            "high": 0.573
+          }
+        },
+        {
+          "over": 2,
+          "bowler_id": "k-rabada",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 6,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.52,
+            "mid": 0.55,
+            "high": 0.579
+          }
+        },
+        {
+          "over": 3,
+          "bowler_id": "mohammed-siraj",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 7,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 2,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.509,
+            "mid": 0.542,
+            "high": 0.577
+          }
+        },
+        {
+          "over": 4,
+          "bowler_id": "k-rabada",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 9,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 6,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.481,
+            "mid": 0.515,
+            "high": 0.551
+          }
+        },
+        {
+          "over": 5,
+          "bowler_id": "rashid-khan",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 4,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.504,
+            "mid": 0.545,
+            "high": 0.587
+          }
+        },
+        {
+          "over": 6,
+          "bowler_id": "ashok-sharma",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 23,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 6,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.332,
+            "mid": 0.358,
+            "high": 0.395
+          }
+        },
+        {
+          "over": 7,
+          "bowler_id": "m-prasidh-krishna",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 8,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 2,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.313,
+            "mid": 0.343,
+            "high": 0.382
+          }
+        },
+        {
+          "over": 8,
+          "bowler_id": "rashid-khan",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 5,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.328,
+            "mid": 0.365,
+            "high": 0.412
+          }
+        },
+        {
+          "over": 9,
+          "bowler_id": "m-prasidh-krishna",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 21,
+          "wickets": 1,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 0,
+              "wicket": true
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 6,
+              "wicket": false
+            },
+            {
+              "runs": 6,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.279,
+            "mid": 0.306,
+            "high": 0.339
+          }
+        },
+        {
+          "over": 10,
+          "bowler_id": "rashid-khan",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 4,
+          "wickets": 2,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": true
+            },
+            {
+              "runs": 0,
+              "wicket": true
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.564,
+            "mid": 0.593,
+            "high": 0.614
+          }
+        },
+        {
+          "over": 11,
+          "bowler_id": "washington-sundar",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 11,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 6,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 2,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.511,
+            "mid": 0.54,
+            "high": 0.564
+          }
+        },
+        {
+          "over": 12,
+          "bowler_id": "ashok-sharma",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 6,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.536,
+            "mid": 0.569,
+            "high": 0.601
+          }
+        },
+        {
+          "over": 13,
+          "bowler_id": "m-prasidh-krishna",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 12,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 2,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.466,
+            "mid": 0.499,
+            "high": 0.532
+          }
+        },
+        {
+          "over": 14,
+          "bowler_id": "rashid-khan",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 4,
+          "wickets": 1,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": true
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.68,
+            "mid": 0.712,
+            "high": 0.738
+          }
+        },
+        {
+          "over": 15,
+          "bowler_id": "k-rabada",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 8,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.704,
+            "mid": 0.739,
+            "high": 0.764
+          }
+        },
+        {
+          "over": 16,
+          "bowler_id": "ashok-sharma",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 16,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 5,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.559,
+            "mid": 0.603,
+            "high": 0.631
+          }
+        },
+        {
+          "over": 17,
+          "bowler_id": "mohammed-siraj",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 8,
+          "wickets": 2,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": true
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": true
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.848,
+            "mid": 0.873,
+            "high": 0.888
+          }
+        },
+        {
+          "over": 18,
+          "bowler_id": "k-rabada",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 9,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 2,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.902,
+            "mid": 0.922,
+            "high": 0.935
+          }
+        },
+        {
+          "over": 19,
+          "bowler_id": "mohammed-siraj",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 23,
+          "wickets": 0,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 6,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 6,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 0.45,
+            "mid": 0.493,
+            "high": 0.519
+          }
+        },
+        {
+          "over": 20,
+          "bowler_id": "m-prasidh-krishna",
+          "start_seconds": null,
+          "end_seconds": null,
+          "runs": 11,
+          "wickets": 2,
+          "delays": [],
+          "balls": [
+            {
+              "runs": 4,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": true
+            },
+            {
+              "runs": 1,
+              "wicket": false
+            },
+            {
+              "runs": 6,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": false
+            },
+            {
+              "runs": 0,
+              "wicket": true
+            }
+          ],
+          "penalty_risk": null,
+          "win_probability": {
+            "low": 1.0,
+            "mid": 1.0,
+            "high": 1.0
+          }
+        }
+      ]
+    }
+  ]
+}

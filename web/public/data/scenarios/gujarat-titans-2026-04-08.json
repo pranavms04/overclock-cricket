@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "is_sample": true,
+  "invented": [
+    "over_times",
+    "penalty_cost"
+  ],
+  "id": "gujarat-titans-2026-04-08",
+  "title": "Gujarat Titans defend 210 with eight overs left, 2026-04-08",
+  "batting_team": "Delhi Capitals",
+  "bowling_team": "Gujarat Titans",
+  "state": {
+    "scheduled_overs": 20,
+    "overs_completed": 12,
+    "runs": 118,
+    "wickets": 3,
+    "target": 211,
+    "elapsed_seconds": 3400,
+    "timeout_seconds_taken": 150,
+    "allowance_seconds": 0,
+    "last_bowler_id": "ashok-sharma",
+    "dew": 0.71
+  },
+  "model": {
+    "seconds_per_wicket": 75,
+    "runs_lost_per_wicket": 0.22,
+    "death_from_over": 17,
+    "dew_rise_per_over": 0.0,
+    "penalty_runs": 4.0,
+    "timeout_after_over": 16,
+    "uncertainty": {
+      "seconds": 7.0,
+      "runs": 2.5
+    }
+  },
+  "bowlers": [
+    {
+      "id": "mohammed-siraj",
+      "name": "Mohammed Siraj",
+      "type": "pace",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 12.0,
+        "sd": 4.55
+      },
+      "wickets": 0.461,
+      "dew_runs": 0.0,
+      "death_runs": 1.89
+    },
+    {
+      "id": "k-rabada",
+      "name": "K Rabada",
+      "type": "pace",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 11.65,
+        "sd": 4.55
+      },
+      "wickets": 0.477,
+      "dew_runs": 0.0,
+      "death_runs": 1.76
+    },
+    {
+      "id": "rashid-khan",
+      "name": "Rashid Khan",
+      "type": "spin",
+      "overs_bowled": 3,
+      "seconds": {
+        "mean": 215.0,
+        "sd": 14.0
+      },
+      "runs": {
+        "mean": 10.63,
+        "sd": 4.55
+      },
+      "wickets": 0.481,
+      "dew_runs": 0.0,
+      "death_runs": 1.72
+    },
+    {
+      "id": "ashok-sharma",
+      "name": "Ashok Sharma",
+      "type": "pace",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 11.62,
+        "sd": 4.55
+      },
+      "wickets": 0.464,
+      "dew_runs": 0.0,
+      "death_runs": 1.86
+    },
+    {
+      "id": "m-prasidh-krishna",
+      "name": "M Prasidh Krishna",
+      "type": "pace",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 11.61,
+        "sd": 4.55
+      },
+      "wickets": 0.459,
+      "dew_runs": 0.0,
+      "death_runs": 1.82
+    },
+    {
+      "id": "washington-sundar",
+      "name": "Washington Sundar",
+      "type": "spin",
+      "overs_bowled": 1,
+      "seconds": {
+        "mean": 215.0,
+        "sd": 14.0
+      },
+      "runs": {
+        "mean": 10.96,
+        "sd": 4.55
+      },
+      "wickets": 0.476,
+      "dew_runs": 0.0,
+      "death_runs": 1.93
+    }
+  ]
+}

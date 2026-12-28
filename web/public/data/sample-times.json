@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "is_sample": true,
+  "times": {
+    "innings": 4,
+    "overs": 80,
+    "type": [
+      {
+        "mean": 291,
+        "low": 238,
+        "high": 350,
+        "overs": 48,
+        "label": "Pace"
+      },
+      {
+        "mean": 239,
+        "low": 196,
+        "high": 309,
+        "overs": 32,
+        "label": "Spin"
+      }
+    ],
+    "phase": [
+      {
+        "mean": 289,
+        "low": 215,
+        "high": 350,
+        "overs": 24,
+        "label": "Overs 1 to 6"
+      },
+      {
+        "mean": 251,
+        "low": 196,
+        "high": 319,
+        "overs": 40,
+        "label": "Overs 7 to 16"
+      },
+      {
+        "mean": 291,
+        "low": 241,
+        "high": 363,
+        "overs": 16,
+        "label": "Overs 17 to 20"
+      }
+    ],
+    "wickets": [
+      {
+        "mean": 246,
+        "low": 199,
+        "high": 280,
+        "overs": 57,
+        "label": "No wicket"
+      },
+      {
+        "mean": 330,
+        "low": 266,
+        "high": 388,
+        "overs": 23,
+        "label": "A wicket fell"
+      }
+    ],
+    "reviews": [
+      {
+        "mean": 256,
+        "low": 201,
+        "high": 329,
+        "overs": 69,
+        "label": "No review"
+      },
+      {
+        "mean": 358,
+        "low": 291,
+        "high": 393,
+        "overs": 11,
+        "label": "A review"
+      }
+    ]
+  }
+}
