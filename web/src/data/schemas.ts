@@ -127,6 +127,10 @@ export const scenarioSchema = z.strictObject({
   title: text,
   batting_team: text,
   bowling_team: text,
+  /** Where the chase really ended. Missing for invented situations. */
+  real_score: z
+    .strictObject({ runs: wholeNonNegative, wickets: z.number().int().min(0).max(10) })
+    .optional(),
   state: z.strictObject({
     scheduled_overs: z.number().int().min(1).max(20),
     overs_completed: wholeNonNegative,

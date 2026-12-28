@@ -9,6 +9,10 @@
   "title": "Gujarat Titans defend 210 v Delhi Capitals, 2026-04-08",
   "batting_team": "Delhi Capitals",
   "bowling_team": "Gujarat Titans",
+  "real_score": {
+    "runs": 209,
+    "wickets": 8
+  },
   "state": {
     "scheduled_overs": 20,
     "overs_completed": 12,

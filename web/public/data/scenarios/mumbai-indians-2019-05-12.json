@@ -9,6 +9,10 @@
   "title": "Mumbai Indians defend 149 v Chennai Super Kings, 2019 final",
   "batting_team": "Chennai Super Kings",
   "bowling_team": "Mumbai Indians",
+  "real_score": {
+    "runs": 148,
+    "wickets": 7
+  },
   "state": {
     "scheduled_overs": 20,
     "overs_completed": 12,

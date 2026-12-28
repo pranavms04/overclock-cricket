@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest'
 import { missesCutoff } from '../domain/clock'
 import { bowlerEligibility } from '../domain/eligibility'
 import { forecast } from '../domain/forecast'
-import { openingState } from '../domain/innings'
+import { openingState, realResult } from '../domain/innings'
 import { rules } from '../domain/rules'
 import {
   insightsSchema,
@@ -50,6 +50,21 @@ describe('sample data', () => {
       expect(options.length, s.id).toBeGreaterThan(2)
       expect(kinds.size, s.id).toBe(2)
     }
+  })
+
+  it('says how each real chase ended, and never for an invented one', () => {
+    const ended = Object.fromEntries(scenarios.map((s) => [s.id, realResult(s)]))
+    expect(ended['sample-chase']).toBeNull()
+    expect(ended['mumbai-indians-2019-05-12']).toBe('Mumbai Indians won by 1 run')
+    expect(ended['royal-challengers-bengaluru-2025-06-03']).toBe(
+      'Royal Challengers Bengaluru won by 6 runs',
+    )
+    expect(ended['royal-challengers-bangalore-2023-04-10']).toBe(
+      'Lucknow Super Giants won by 1 wicket',
+    )
+    expect(ended['kings-xi-punjab-2020-09-27']).toBe('Rajasthan Royals won by 4 wickets')
+    for (const s of scenarios.filter((x) => !x.id.startsWith('sample')))
+      expect(ended[s.id], s.id).not.toBeNull()
   })
 
   it('publishes results that hold no sample numbers', () => {

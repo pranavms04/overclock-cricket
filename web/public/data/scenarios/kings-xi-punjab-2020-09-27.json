@@ -9,6 +9,10 @@
   "title": "Kings XI Punjab defend 223 v Rajasthan Royals, 2020-09-27",
   "batting_team": "Rajasthan Royals",
   "bowling_team": "Kings XI Punjab",
+  "real_score": {
+    "runs": 226,
+    "wickets": 6
+  },
   "state": {
     "scheduled_overs": 20,
     "overs_completed": 12,

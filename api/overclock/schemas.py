@@ -164,12 +164,18 @@ class ScenarioState(Strict):
     dew: Probability  # weather-based proxy, not a measurement
 
 
+class RealScore(Strict):
+    runs: WholeNonNegative
+    wickets: Wickets
+
+
 class Scenario(DataFile):
     invented: list[Literal["over_times", "penalty_cost"]] | None = None  # None: all of it
     id: Id
     title: Text
     batting_team: Text
     bowling_team: Text
+    real_score: RealScore | None = None  # where the chase really ended; None for invented ones
     state: ScenarioState
     model: ScenarioModel
     bowlers: Annotated[list[ScenarioBowler], Field(min_length=2)]

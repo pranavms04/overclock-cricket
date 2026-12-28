@@ -2,7 +2,7 @@ import { useMemo, useState, type RefObject } from 'react'
 import type { Scenario } from '../../data/schemas'
 import { formatClock } from '../../domain/clock'
 import { modelInnings } from '../../domain/forecast'
-import { resultOf, type PlayedOver, type Result } from '../../domain/innings'
+import { realResult, resultOf, type PlayedOver, type Result } from '../../domain/innings'
 import { rules } from '../../domain/rules'
 import { encodeGame, type Game } from '../../domain/shareLink'
 
@@ -55,6 +55,7 @@ export function EndScreen({
       penalty: overs.some((o) => o.penalised) ? 'Yes' : 'No',
     }
   }
+  const real = realResult(scenario)
   const mine = summary(played)
   const theirs = summary(model)
   const same = played.filter((o, i) => model[i]?.bowlerId === o.bowlerId).length
@@ -115,6 +116,19 @@ export function EndScreen({
           ))}
         </tbody>
       </table>
+
+      {real && (
+        <section className="mt-5">
+          <h3 className="text-2xl">What really happened</h3>
+          <p className="mt-1">
+            {real}. {scenario.batting_team} finished on {scenario.real_score?.runs}/
+            {scenario.real_score?.wickets}, chasing {scenario.state.target}.
+          </p>
+          <p className="mt-1 text-sm text-muted">
+            Your innings began from the same score, but its runs, wickets and times are simulated.
+          </p>
+        </section>
+      )}
 
       <label className="mt-5 block text-sm text-muted" htmlFor="share-link">
         Link to this innings

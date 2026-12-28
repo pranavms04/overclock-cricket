@@ -110,6 +110,18 @@ export function resultOf(scenario: Scenario, state: InningsState): Result | null
   return state.runs === target - 1 ? 'tied' : 'won'
 }
 
+const count = (n: number, thing: string) => `${n} ${thing}${n === 1 ? '' : 's'}`
+
+/** How the real match ended, or null for an invented one. */
+export function realResult(scenario: Scenario): string | null {
+  const { real_score: score, batting_team, bowling_team, state } = scenario
+  if (!score) return null
+  if (score.runs >= state.target)
+    return `${batting_team} won by ${count(ALL_OUT - score.wickets, 'wicket')}`
+  const margin = state.target - 1 - score.runs
+  return margin === 0 ? 'Scores finished level' : `${bowling_team} won by ${count(margin, 'run')}`
+}
+
 /** Average extra runs that do not depend on luck. */
 export function runAdjustment(
   scenario: Scenario,

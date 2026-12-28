@@ -111,6 +111,10 @@ def freeze(
                 "title": f"{bowling} defend {target - 1} v {batting}, {when or date}",
                 "batting_team": batting,
                 "bowling_team": bowling,
+                "real_score": {
+                    "runs": int(innings["runs"].sum()),
+                    "wickets": int(innings["wickets"].sum()),
+                },
                 "state": {
                     "scheduled_overs": 20,
                     "overs_completed": after,

@@ -230,6 +230,28 @@ test('every real situation opens from the menu with a choice of bowlers', async 
   }
 })
 
+test('the end of a real chase says what really happened', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await page.goto('/decide?m=mumbai-indians-2019-05-12&s=7')
+  const end = page.getByRole('heading', { name: /your captaincy vs the model/i })
+  for (let over = 13; over <= 20; over++) {
+    await expect(
+      page.getByRole('heading', { name: `Choose who bowls over ${over}` }).or(end),
+    ).toBeVisible()
+    if (await end.isVisible()) break
+    // Not before the end, or it would spoil the match.
+    await expect(page.getByText('What really happened')).toHaveCount(0)
+    await page
+      .getByRole('button', { name: /^Bowl / })
+      .first()
+      .click()
+  }
+  await expect(page.getByRole('heading', { name: 'What really happened' })).toBeVisible()
+  await expect(page.getByText(/Mumbai Indians won by 1 run\./)).toBeVisible()
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
 test('a broken innings link starts a new one', async ({ page }) => {
   await page.goto('/decide?m=sample-chase&s=7&o=adeni.40')
   await expect(page.getByText(/not a legal innings/)).toBeVisible()

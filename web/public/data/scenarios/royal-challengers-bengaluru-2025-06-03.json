@@ -9,6 +9,10 @@
   "title": "Royal Challengers Bengaluru defend 190 v Punjab Kings, 2025 final",
   "batting_team": "Punjab Kings",
   "bowling_team": "Royal Challengers Bengaluru",
+  "real_score": {
+    "runs": 184,
+    "wickets": 7
+  },
   "state": {
     "scheduled_overs": 20,
     "overs_completed": 12,

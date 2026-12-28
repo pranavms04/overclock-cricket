@@ -9,6 +9,10 @@
   "title": "Kolkata Knight Riders defend 222 v Royal Challengers Bengaluru, 2024-04-21",
   "batting_team": "Royal Challengers Bengaluru",
   "bowling_team": "Kolkata Knight Riders",
+  "real_score": {
+    "runs": 221,
+    "wickets": 10
+  },
   "state": {
     "scheduled_overs": 20,
     "overs_completed": 12,

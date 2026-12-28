@@ -9,6 +9,10 @@
   "title": "Lucknow Super Giants defend 210 v Kolkata Knight Riders, 2022-05-18",
   "batting_team": "Kolkata Knight Riders",
   "bowling_team": "Lucknow Super Giants",
+  "real_score": {
+    "runs": 208,
+    "wickets": 8
+  },
   "state": {
     "scheduled_overs": 20,
     "overs_completed": 12,

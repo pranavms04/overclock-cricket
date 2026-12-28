@@ -9,6 +9,10 @@
   "title": "Royal Challengers Bangalore defend 212 v Lucknow Super Giants, 2023-04-10",
   "batting_team": "Lucknow Super Giants",
   "bowling_team": "Royal Challengers Bangalore",
+  "real_score": {
+    "runs": 213,
+    "wickets": 9
+  },
   "state": {
     "scheduled_overs": 20,
     "overs_completed": 12,
