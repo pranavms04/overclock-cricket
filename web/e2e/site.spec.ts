@@ -14,6 +14,7 @@ const PAGES = [
   },
   { path: '/insights', heading: /insights/i, sample: 4 },
   { path: '/method', heading: /method/i, sample: false },
+  { path: '/case-study', heading: /case study/i, sample: false },
   { path: '/lab', heading: /animation lab/i, sample: false },
   { path: '/tagger', heading: /tagger/i, sample: false },
   { path: '/no-such-page', heading: /page not found/i, sample: false },
@@ -252,6 +253,17 @@ test('the end of a real chase says what really happened', async ({ page }) => {
   expect(violations.map((v) => v.id)).toEqual([])
 })
 
+test('the case study shows its numbers and leads to a playable match', async ({ page }) => {
+  const results = JSON.parse(readFileSync('public/data/results.json', 'utf8')) as {
+    matches: number
+  }
+  await page.goto('/case-study')
+  await expect(page.getByText(`${results.matches.toLocaleString('en')} IPL matches`)).toBeVisible()
+  await expect(page.locator('main')).not.toContainText(/undefined|NaN/)
+  await page.getByRole('link', { name: 'Captain the 2019 final' }).click()
+  await expect(page.getByLabel('Situation')).toHaveValue('mumbai-indians-2019-05-12')
+})
+
 test('a broken innings link starts a new one', async ({ page }) => {
   await page.goto('/decide?m=sample-chase&s=7&o=adeni.40')
   await expect(page.getByText(/not a legal innings/)).toBeVisible()
@@ -377,6 +389,7 @@ test('each address has its own file and title, for hosts without redirect rules'
   const html = async (path: string) => (await request.get(path)).text()
   expect(await html('/decide/index.html')).toContain('<title>Captain’s decision | OverClock')
   expect(await html('/match/sample-001/index.html')).toContain('<title>Mesa Kites v Harbour')
+  expect(await html('/case-study/index.html')).toContain('<title>Case study | OverClock')
   expect(await html('/404.html')).toContain('id="root"')
 })
 

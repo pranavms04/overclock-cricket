@@ -10,5 +10,5 @@
 
 The photographers do not endorse this project. Rebuild with `scripts/prepare-photos.py`.
 
-`preview.jpg` and the pictures in `docs/screenshots/` show the 3D scene, so they include the Eden Park photo
+`preview.jpg`, `case-study.webp` and the pictures in `docs/screenshots/` show the 3D scene, so they include the Eden Park photo
 above, under the same licence.

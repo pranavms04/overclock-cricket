@@ -3,6 +3,7 @@ import { QueryState } from '../../components/QueryState'
 import { useResults } from '../../data/queries'
 import type { Results } from '../../data/schemas'
 import { percent } from '../decide/format'
+import { dewAnswer } from './dew'
 
 const count = (n: number) => n.toLocaleString('en')
 
@@ -81,20 +82,15 @@ export function Findings() {
       <section id="dew">
         <h2>Does dew really hurt spin?</h2>
         <p>
-          {dew.runs.low > 0
-            ? 'Yes, in this data.'
-            : dew.runs.high < 0
-              ? 'Not in this data. It points the other way.'
-              : 'We found no clear sign of it.'}{' '}
-          Compared with pace in the same innings, and allowing for grounds that suit spin, an over
-          of spin in full dew went for {Math.abs(dew.runs.mid)} runs{' '}
+          {dewAnswer(dew)} Compared with pace in the same innings, and allowing for grounds that
+          suit spin, an over of spin in full dew went for {Math.abs(dew.runs.mid)} runs{' '}
           {dew.runs.mid < 0 ? 'fewer' : 'more'} than in dry air. The plausible range runs from{' '}
           {change(dew.runs.low)} to {change(dew.runs.high)}, based on {count(dew.overs)} overs in{' '}
           {count(dew.matches)} night matches.
         </p>
         <p className="mt-3">
           This does not prove dew is harmless. The estimate is rough, and captains may already avoid
-          spin when the ball is wet. For the real situation, dew is given no cost.
+          spin when the ball is wet. For the real situations, dew is given no cost.
         </p>
       </section>
       <section>

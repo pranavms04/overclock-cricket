@@ -1,16 +1,22 @@
+import { Link } from 'react-router'
 import { Page } from '../components/Page'
+import { REPO_URL } from '../data/repo'
 import { formatClock } from '../domain/clock'
 import { TRIALS } from '../domain/forecast'
 import { rules } from '../domain/rules'
 import { Findings } from './method/Findings'
 
-/** Set when the site is published from a repository. */
-const REPO_URL = import.meta.env.VITE_REPO_URL as string | undefined
-
 export default function Method() {
   return (
     <Page title="Method">
       <div className="max-w-prose space-y-8 text-lg [&_h2]:mb-2 [&_h2]:text-3xl">
+        <p>
+          In a hurry? The{' '}
+          <Link className="underline" to="/case-study">
+            case study
+          </Link>{' '}
+          covers the project in about two minutes.
+        </p>
         <section>
           <h2>What is real and what is not</h2>
           <p>

@@ -14,6 +14,10 @@ const PAGES: Record<string, [title: string, description: string]> = {
     'Method | OverClock',
     'Where the numbers come from, how they were tested, and the limits.',
   ],
+  'case-study': [
+    'Case study | OverClock',
+    'A cricket decision, 3D and tested models: what was built, what the data showed and what is still missing.',
+  ],
   lab: ['Animation lab | OverClock', 'Play each 3D animation on its own.'],
   tagger: ['Tagger | OverClock', 'Record how long each over takes.'],
 }

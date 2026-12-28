@@ -72,6 +72,10 @@ export function Layout() {
             Open-Meteo
           </a>
           .{' '}
+          <Link className="underline" to="/case-study">
+            Case study
+          </Link>
+          .{' '}
           <Link className="underline" to="/method">
             Photo credits
           </Link>
