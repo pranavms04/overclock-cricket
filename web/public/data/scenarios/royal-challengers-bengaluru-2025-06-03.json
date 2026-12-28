@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "is_sample": true,
+  "invented": [
+    "over_times",
+    "penalty_cost"
+  ],
+  "id": "royal-challengers-bengaluru-2025-06-03",
+  "title": "Royal Challengers Bengaluru defend 190 v Punjab Kings, 2025 final",
+  "batting_team": "Punjab Kings",
+  "bowling_team": "Royal Challengers Bengaluru",
+  "state": {
+    "scheduled_overs": 20,
+    "overs_completed": 12,
+    "runs": 98,
+    "wickets": 3,
+    "target": 191,
+    "elapsed_seconds": 3400,
+    "timeout_seconds_taken": 150,
+    "allowance_seconds": 0,
+    "last_bowler_id": "r-shepherd",
+    "dew": 0.16
+  },
+  "model": {
+    "seconds_per_wicket": 75,
+    "runs_lost_per_wicket": 0.31,
+    "death_from_over": 17,
+    "dew_rise_per_over": 0.0,
+    "penalty_runs": 4.0,
+    "timeout_after_over": 16,
+    "uncertainty": {
+      "seconds": 7.0,
+      "runs": 2.5
+    }
+  },
+  "bowlers": [
+    {
+      "id": "b-kumar",
+      "name": "B Kumar",
+      "type": "pace",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 10.72,
+        "sd": 4.51
+      },
+      "wickets": 0.458,
+      "dew_runs": 0.0,
+      "death_runs": 1.63
+    },
+    {
+      "id": "yash-dayal",
+      "name": "Yash Dayal",
+      "type": "pace",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 11.62,
+        "sd": 4.51
+      },
+      "wickets": 0.448,
+      "dew_runs": 0.0,
+      "death_runs": 1.8
+    },
+    {
+      "id": "jr-hazlewood",
+      "name": "JR Hazlewood",
+      "type": "pace",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 10.76,
+        "sd": 4.51
+      },
+      "wickets": 0.474,
+      "dew_runs": 0.0,
+      "death_runs": 1.76
+    },
+    {
+      "id": "kh-pandya",
+      "name": "KH Pandya",
+      "type": "spin",
+      "overs_bowled": 3,
+      "seconds": {
+        "mean": 215.0,
+        "sd": 14.0
+      },
+      "runs": {
+        "mean": 10.39,
+        "sd": 4.51
+      },
+      "wickets": 0.466,
+      "dew_runs": 0.0,
+      "death_runs": 1.75
+    },
+    {
+      "id": "suyash-sharma",
+      "name": "Suyash Sharma",
+      "type": "spin",
+      "overs_bowled": 1,
+      "seconds": {
+        "mean": 215.0,
+        "sd": 14.0
+      },
+      "runs": {
+        "mean": 10.94,
+        "sd": 4.51
+      },
+      "wickets": 0.456,
+      "dew_runs": 0.0,
+      "death_runs": 1.83
+    },
+    {
+      "id": "r-shepherd",
+      "name": "R Shepherd",
+      "type": "pace",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 11.75,
+        "sd": 4.51
+      },
+      "wickets": 0.461,
+      "dew_runs": 0.0,
+      "death_runs": 1.86
+    }
+  ]
+}

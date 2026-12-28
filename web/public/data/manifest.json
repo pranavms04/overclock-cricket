@@ -38,7 +38,31 @@
   "scenarios": [
     {
       "id": "gujarat-titans-2026-04-08",
-      "title": "Gujarat Titans defend 210 with eight overs left, 2026-04-08"
+      "title": "Gujarat Titans defend 210 v Delhi Capitals, 2026-04-08"
+    },
+    {
+      "id": "royal-challengers-bengaluru-2025-06-03",
+      "title": "Royal Challengers Bengaluru defend 190 v Punjab Kings, 2025 final"
+    },
+    {
+      "id": "kolkata-knight-riders-2024-04-21",
+      "title": "Kolkata Knight Riders defend 222 v Royal Challengers Bengaluru, 2024-04-21"
+    },
+    {
+      "id": "royal-challengers-bangalore-2023-04-10",
+      "title": "Royal Challengers Bangalore defend 212 v Lucknow Super Giants, 2023-04-10"
+    },
+    {
+      "id": "lucknow-super-giants-2022-05-18",
+      "title": "Lucknow Super Giants defend 210 v Kolkata Knight Riders, 2022-05-18"
+    },
+    {
+      "id": "kings-xi-punjab-2020-09-27",
+      "title": "Kings XI Punjab defend 223 v Rajasthan Royals, 2020-09-27"
+    },
+    {
+      "id": "mumbai-indians-2019-05-12",
+      "title": "Mumbai Indians defend 149 v Chennai Super Kings, 2019 final"
     },
     {
       "id": "sample-chase",

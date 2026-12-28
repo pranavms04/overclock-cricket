@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "is_sample": true,
+  "invented": [
+    "over_times",
+    "penalty_cost"
+  ],
+  "id": "royal-challengers-bangalore-2023-04-10",
+  "title": "Royal Challengers Bangalore defend 212 v Lucknow Super Giants, 2023-04-10",
+  "batting_team": "Lucknow Super Giants",
+  "bowling_team": "Royal Challengers Bangalore",
+  "state": {
+    "scheduled_overs": 20,
+    "overs_completed": 12,
+    "runs": 116,
+    "wickets": 5,
+    "target": 213,
+    "elapsed_seconds": 3400,
+    "timeout_seconds_taken": 150,
+    "allowance_seconds": 0,
+    "last_bowler_id": "mohammed-siraj",
+    "dew": 0.01
+  },
+  "model": {
+    "seconds_per_wicket": 75,
+    "runs_lost_per_wicket": 0.9,
+    "death_from_over": 17,
+    "dew_rise_per_over": 0.0,
+    "penalty_runs": 4.0,
+    "timeout_after_over": 16,
+    "uncertainty": {
+      "seconds": 7.0,
+      "runs": 2.5
+    }
+  },
+  "bowlers": [
+    {
+      "id": "mohammed-siraj",
+      "name": "Mohammed Siraj",
+      "type": "pace",
+      "overs_bowled": 3,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 10.5,
+        "sd": 4.44
+      },
+      "wickets": 0.468,
+      "dew_runs": 0.0,
+      "death_runs": 2.57
+    },
+    {
+      "id": "dj-willey",
+      "name": "DJ Willey",
+      "type": "pace",
+      "overs_bowled": 3,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 10.05,
+        "sd": 4.44
+      },
+      "wickets": 0.477,
+      "dew_runs": 0.0,
+      "death_runs": 2.53
+    },
+    {
+      "id": "wd-parnell",
+      "name": "WD Parnell",
+      "type": "pace",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 9.91,
+        "sd": 4.44
+      },
+      "wickets": 0.479,
+      "dew_runs": 0.0,
+      "death_runs": 2.34
+    },
+    {
+      "id": "hv-patel",
+      "name": "HV Patel",
+      "type": "pace",
+      "overs_bowled": 1,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 10.37,
+        "sd": 4.44
+      },
+      "wickets": 0.468,
+      "dew_runs": 0.0,
+      "death_runs": 2.53
+    },
+    {
+      "id": "kv-sharma",
+      "name": "KV Sharma",
+      "type": "spin",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 215.0,
+        "sd": 14.0
+      },
+      "runs": {
+        "mean": 9.91,
+        "sd": 4.44
+      },
+      "wickets": 0.482,
+      "dew_runs": 0.0,
+      "death_runs": 2.8
+    },
+    {
+      "id": "shahbaz-ahmed",
+      "name": "Shahbaz Ahmed",
+      "type": "spin",
+      "overs_bowled": 1,
+      "seconds": {
+        "mean": 215.0,
+        "sd": 14.0
+      },
+      "runs": {
+        "mean": 10.23,
+        "sd": 4.44
+      },
+      "wickets": 0.485,
+      "dew_runs": 0.0,
+      "death_runs": 2.77
+    }
+  ]
+}

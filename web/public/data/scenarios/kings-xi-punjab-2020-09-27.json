@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "is_sample": true,
+  "invented": [
+    "over_times",
+    "penalty_cost"
+  ],
+  "id": "kings-xi-punjab-2020-09-27",
+  "title": "Kings XI Punjab defend 223 v Rajasthan Royals, 2020-09-27",
+  "batting_team": "Rajasthan Royals",
+  "bowling_team": "Kings XI Punjab",
+  "state": {
+    "scheduled_overs": 20,
+    "overs_completed": 12,
+    "runs": 118,
+    "wickets": 2,
+    "target": 224,
+    "elapsed_seconds": 3400,
+    "timeout_seconds_taken": 150,
+    "allowance_seconds": 0,
+    "last_bowler_id": "gj-maxwell",
+    "dew": 0.69
+  },
+  "model": {
+    "seconds_per_wicket": 75,
+    "runs_lost_per_wicket": 0.19,
+    "death_from_over": 17,
+    "dew_rise_per_over": 0.0,
+    "penalty_runs": 4.0,
+    "timeout_after_over": 16,
+    "uncertainty": {
+      "seconds": 7.0,
+      "runs": 2.5
+    }
+  },
+  "bowlers": [
+    {
+      "id": "ss-cottrell",
+      "name": "SS Cottrell",
+      "type": "pace",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 12.0,
+        "sd": 4.38
+      },
+      "wickets": 0.486,
+      "dew_runs": 0.0,
+      "death_runs": 1.27
+    },
+    {
+      "id": "mohammed-shami",
+      "name": "Mohammed Shami",
+      "type": "pace",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 12.52,
+        "sd": 4.38
+      },
+      "wickets": 0.453,
+      "dew_runs": 0.0,
+      "death_runs": 1.68
+    },
+    {
+      "id": "ravi-bishnoi",
+      "name": "Ravi Bishnoi",
+      "type": "spin",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 215.0,
+        "sd": 14.0
+      },
+      "runs": {
+        "mean": 11.93,
+        "sd": 4.38
+      },
+      "wickets": 0.485,
+      "dew_runs": 0.0,
+      "death_runs": 1.32
+    },
+    {
+      "id": "jds-neesham",
+      "name": "JDS Neesham",
+      "type": "pace",
+      "overs_bowled": 3,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 12.48,
+        "sd": 4.38
+      },
+      "wickets": 0.449,
+      "dew_runs": 0.0,
+      "death_runs": 1.64
+    },
+    {
+      "id": "m-ashwin",
+      "name": "M Ashwin",
+      "type": "spin",
+      "overs_bowled": 1,
+      "seconds": {
+        "mean": 215.0,
+        "sd": 14.0
+      },
+      "runs": {
+        "mean": 11.96,
+        "sd": 4.38
+      },
+      "wickets": 0.482,
+      "dew_runs": 0.0,
+      "death_runs": 1.37
+    },
+    {
+      "id": "gj-maxwell",
+      "name": "GJ Maxwell",
+      "type": "spin",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 215.0,
+        "sd": 14.0
+      },
+      "runs": {
+        "mean": 12.35,
+        "sd": 4.38
+      },
+      "wickets": 0.471,
+      "dew_runs": 0.0,
+      "death_runs": 1.77
+    }
+  ]
+}

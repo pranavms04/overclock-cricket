@@ -68,6 +68,44 @@ def bins(p: pd.Series, y: pd.Series, count: int) -> list[dict[str, Any]]:
     ]
 
 
+# Well-known close finishes, one per season, chosen by hand: match and the end of its title.
+# All were played after the seasons that the simulator's settings were tuned on.
+FAMOUS = {
+    "1473511": "2025 final",
+    "1426274": "2024-04-21",
+    "1359489": "2023-04-10",
+    "1304112": "2022-05-18",
+    "1216527": "2020-09-27",
+    "1181768": "2019 final",
+}
+
+
+def famous_chases(o: pd.DataFrame, settings: tuple[float, float]) -> list[Scenario]:
+    """Rates come from the seasons before each match."""
+    out = []
+    for match_id, when in FAMOUS.items():
+        season = int(o.loc[o["match_id"] == match_id, "season"].iloc[0])
+        models = fit(o[(o["season"] < season) & o["usable"]])
+        s = freeze(o, match_id, backtest.AFTER, models, when)
+        if s is None:
+            raise ValueError(f"match {match_id} cannot be frozen after {backtest.AFTER} overs")
+        out.append(backtest.tuned(s, *settings))
+    return out
+
+
+def write_scenarios(o: pd.DataFrame, chases: pd.DataFrame, settings: tuple[float, float]) -> None:
+    latest = pick_chase(o, chases, settings)
+    found = [*([latest] if latest else []), *famous_chases(o, settings)]
+    for old in (SITE_DATA / "scenarios").glob("*.json"):
+        if not old.stem.startswith("sample"):
+            old.unlink()
+    for s in found:
+        data = s.model_dump()
+        for b in data["bowlers"]:
+            b["runs"]["mean"] = round(b["runs"]["mean"], 2)
+        write(f"scenarios/{s.id}.json", data)
+
+
 def pick_chase(
     o: pd.DataFrame, chases: pd.DataFrame, settings: tuple[float, float]
 ) -> Scenario | None:
@@ -184,18 +222,10 @@ def main() -> None:
     )
     write("results.json", results.model_dump())
 
-    scenario = pick_chase(o, chases, settings)
-    if scenario:
-        for old in (SITE_DATA / "scenarios").glob("*.json"):
-            if not old.stem.startswith("sample"):
-                old.unlink()
-        data = scenario.model_dump()
-        for b in data["bowlers"]:
-            b["runs"]["mean"] = round(b["runs"]["mean"], 2)
-        write(f"scenarios/{scenario.id}.json", data)
+    write_scenarios(o, chases, settings)
     record(results, {**TREES, "run_shift": settings[0], "bowler_doubt": settings[1]})
     publish(matches, o, timed, speed)
-    print("Now run `npm run data:sample` in web/ to list the new scenario in the manifest.")
+    print("Now run `npm run data:sample` in web/ to list the new scenarios in the manifest.")
 
 
 if __name__ == "__main__":

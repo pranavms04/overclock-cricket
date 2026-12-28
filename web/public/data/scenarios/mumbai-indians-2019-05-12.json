@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "is_sample": true,
+  "invented": [
+    "over_times",
+    "penalty_cost"
+  ],
+  "id": "mumbai-indians-2019-05-12",
+  "title": "Mumbai Indians defend 149 v Chennai Super Kings, 2019 final",
+  "batting_team": "Chennai Super Kings",
+  "bowling_team": "Mumbai Indians",
+  "state": {
+    "scheduled_overs": 20,
+    "overs_completed": 12,
+    "runs": 79,
+    "wickets": 3,
+    "target": 150,
+    "elapsed_seconds": 3400,
+    "timeout_seconds_taken": 150,
+    "allowance_seconds": 0,
+    "last_bowler_id": "rd-chahar",
+    "dew": 0.0
+  },
+  "model": {
+    "seconds_per_wicket": 75,
+    "runs_lost_per_wicket": 0.35,
+    "death_from_over": 17,
+    "dew_rise_per_over": 0.0,
+    "penalty_runs": 4.0,
+    "timeout_after_over": 16,
+    "uncertainty": {
+      "seconds": 7.0,
+      "runs": 2.5
+    }
+  },
+  "bowlers": [
+    {
+      "id": "mj-mcclenaghan",
+      "name": "MJ McClenaghan",
+      "type": "pace",
+      "overs_bowled": 3,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 9.09,
+        "sd": 4.35
+      },
+      "wickets": 0.378,
+      "dew_runs": 0.0,
+      "death_runs": 2.15
+    },
+    {
+      "id": "kh-pandya",
+      "name": "KH Pandya",
+      "type": "spin",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 215.0,
+        "sd": 14.0
+      },
+      "runs": {
+        "mean": 8.49,
+        "sd": 4.35
+      },
+      "wickets": 0.376,
+      "dew_runs": 0.0,
+      "death_runs": 2.22
+    },
+    {
+      "id": "sl-malinga",
+      "name": "SL Malinga",
+      "type": "pace",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 8.34,
+        "sd": 4.35
+      },
+      "wickets": 0.38,
+      "dew_runs": 0.0,
+      "death_runs": 2.11
+    },
+    {
+      "id": "jj-bumrah",
+      "name": "JJ Bumrah",
+      "type": "pace",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 8.33,
+        "sd": 4.35
+      },
+      "wickets": 0.369,
+      "dew_runs": 0.0,
+      "death_runs": 2.06
+    },
+    {
+      "id": "rd-chahar",
+      "name": "RD Chahar",
+      "type": "spin",
+      "overs_bowled": 3,
+      "seconds": {
+        "mean": 215.0,
+        "sd": 14.0
+      },
+      "runs": {
+        "mean": 8.89,
+        "sd": 4.35
+      },
+      "wickets": 0.374,
+      "dew_runs": 0.0,
+      "death_runs": 2.27
+    },
+    {
+      "id": "hh-pandya",
+      "name": "HH Pandya",
+      "type": "pace",
+      "overs_bowled": 0,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 9.18,
+        "sd": 4.35
+      },
+      "wickets": 0.382,
+      "dew_runs": 0.0,
+      "death_runs": 2.23
+    }
+  ]
+}

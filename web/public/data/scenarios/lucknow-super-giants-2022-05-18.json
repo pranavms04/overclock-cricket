@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "is_sample": true,
+  "invented": [
+    "over_times",
+    "penalty_cost"
+  ],
+  "id": "lucknow-super-giants-2022-05-18",
+  "title": "Lucknow Super Giants defend 210 v Kolkata Knight Riders, 2022-05-18",
+  "batting_team": "Kolkata Knight Riders",
+  "bowling_team": "Lucknow Super Giants",
+  "state": {
+    "scheduled_overs": 20,
+    "overs_completed": 12,
+    "runs": 125,
+    "wickets": 3,
+    "target": 211,
+    "elapsed_seconds": 3400,
+    "timeout_seconds_taken": 150,
+    "allowance_seconds": 0,
+    "last_bowler_id": "jo-holder",
+    "dew": 0.76
+  },
+  "model": {
+    "seconds_per_wicket": 75,
+    "runs_lost_per_wicket": 0.26,
+    "death_from_over": 17,
+    "dew_rise_per_over": 0.0,
+    "penalty_runs": 4.0,
+    "timeout_after_over": 16,
+    "uncertainty": {
+      "seconds": 7.0,
+      "runs": 2.5
+    }
+  },
+  "bowlers": [
+    {
+      "id": "mohsin-khan",
+      "name": "Mohsin Khan",
+      "type": "pace",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 9.74,
+        "sd": 4.41
+      },
+      "wickets": 0.481,
+      "dew_runs": 0.0,
+      "death_runs": 2.06
+    },
+    {
+      "id": "jo-holder",
+      "name": "JO Holder",
+      "type": "pace",
+      "overs_bowled": 3,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 10.03,
+        "sd": 4.41
+      },
+      "wickets": 0.481,
+      "dew_runs": 0.0,
+      "death_runs": 2.39
+    },
+    {
+      "id": "avesh-khan",
+      "name": "Avesh Khan",
+      "type": "pace",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 10.03,
+        "sd": 4.41
+      },
+      "wickets": 0.469,
+      "dew_runs": 0.0,
+      "death_runs": 2.14
+    },
+    {
+      "id": "k-gowtham",
+      "name": "K Gowtham",
+      "type": "spin",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 215.0,
+        "sd": 14.0
+      },
+      "runs": {
+        "mean": 9.99,
+        "sd": 4.41
+      },
+      "wickets": 0.471,
+      "dew_runs": 0.0,
+      "death_runs": 2.6
+    },
+    {
+      "id": "ravi-bishnoi",
+      "name": "Ravi Bishnoi",
+      "type": "spin",
+      "overs_bowled": 3,
+      "seconds": {
+        "mean": 215.0,
+        "sd": 14.0
+      },
+      "runs": {
+        "mean": 9.88,
+        "sd": 4.41
+      },
+      "wickets": 0.474,
+      "dew_runs": 0.0,
+      "death_runs": 2.32
+    },
+    {
+      "id": "mp-stoinis",
+      "name": "MP Stoinis",
+      "type": "pace",
+      "overs_bowled": 0,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 10.37,
+        "sd": 4.41
+      },
+      "wickets": 0.463,
+      "dew_runs": 0.0,
+      "death_runs": 2.42
+    }
+  ]
+}

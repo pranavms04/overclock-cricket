@@ -3,6 +3,8 @@ import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { missesCutoff } from '../domain/clock'
 import { bowlerEligibility } from '../domain/eligibility'
+import { forecast } from '../domain/forecast'
+import { openingState } from '../domain/innings'
 import { rules } from '../domain/rules'
 import {
   insightsSchema,
@@ -37,6 +39,17 @@ describe('sample data', () => {
   it('flags real situations as sample data while their over times are invented', () => {
     for (const s of scenarios.filter((x) => !x.id.startsWith('sample')))
       expect(s.is_sample).toBe(s.invented !== undefined && s.invented.length > 0)
+  })
+
+  it('leaves a choice between pace and spin in every real situation', () => {
+    const real = scenarios.filter((s) => !s.id.startsWith('sample'))
+    expect(real.length).toBeGreaterThan(5)
+    for (const s of real) {
+      const options = forecast(s, openingState(s), s.state.dew, 0, rules)
+      const kinds = new Set(options.map((o) => s.bowlers.find((b) => b.id === o.id)?.type))
+      expect(options.length, s.id).toBeGreaterThan(2)
+      expect(kinds.size, s.id).toBe(2)
+    }
   })
 
   it('publishes results that hold no sample numbers', () => {

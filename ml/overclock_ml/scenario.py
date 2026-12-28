@@ -40,8 +40,11 @@ def slug(name: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
 
-def freeze(o: pd.DataFrame, match_id: str, after: int, models: OverModels) -> Scenario | None:
-    """None when the chase was over by then, or a bowler's type is unknown."""
+def freeze(
+    o: pd.DataFrame, match_id: str, after: int, models: OverModels, when: str | None = None
+) -> Scenario | None:
+    """None when the chase was over by then, or a bowler's type is unknown. `when` replaces the
+    date in the title."""
     innings = o[(o["match_id"] == match_id) & (o["innings"] == 2)].sort_values("over")
     first = o[(o["match_id"] == match_id) & (o["innings"] == 1)]
     past = innings[innings["over"] <= after]
@@ -97,8 +100,7 @@ def freeze(o: pd.DataFrame, match_id: str, after: int, models: OverModels) -> Sc
     date = str(state["start_utc"].date())
     bowling = str(first["batting"].iloc[0])
     target = int(state["target"])
-    left = 20 - after
-    words = {8: "eight", 7: "seven", 6: "six", 5: "five"}.get(left, str(left))
+    batting = str(state["batting"])
     return Scenario.model_validate_json(
         json.dumps(
             {
@@ -106,8 +108,8 @@ def freeze(o: pd.DataFrame, match_id: str, after: int, models: OverModels) -> Sc
                 "is_sample": True,
                 "invented": ["over_times", "penalty_cost"],
                 "id": f"{slug(bowling)}-{date}",
-                "title": f"{bowling} defend {target - 1} with {words} overs left, {date}",
-                "batting_team": str(state["batting"]),
+                "title": f"{bowling} defend {target - 1} v {batting}, {when or date}",
+                "batting_team": batting,
                 "bowling_team": bowling,
                 "state": {
                     "scheduled_overs": 20,

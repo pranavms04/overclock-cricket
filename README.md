@@ -9,14 +9,14 @@ Independent project. Not affiliated with the BCCI, the IPL or any franchise.
 
 ## What it does
 
-| Page        | What you can do there                                                              |
-| ----------- | ---------------------------------------------------------------------------------- |
-| `/`         | Scroll through a 3D story of why time matters and why the choice is hard           |
-| `/decide`   | Captain the last eight overs of a real chase, then compare yourself with the model |
-| `/match`    | Replay real 2026 matches over by over, with the field and charts linked            |
-| `/insights` | See what 46,000 overs say about pace, spin, dew and scoring                        |
-| `/method`   | Read how the numbers were made and tested, and what is wrong with them             |
-| `/tagger`   | Time the overs of a match by keyboard (signs in to the API to save)                |
+| Page        | What you can do there                                                                   |
+| ----------- | --------------------------------------------------------------------------------------- |
+| `/`         | Scroll through a 3D story of why time matters and why the choice is hard                |
+| `/decide`   | Captain the last eight overs of seven real chases, then compare yourself with the model |
+| `/match`    | Replay real 2026 matches over by over, with the field and charts linked                 |
+| `/insights` | See what 46,000 overs say about pace, spin, dew and scoring                             |
+| `/method`   | Read how the numbers were made and tested, and what is wrong with them                  |
+| `/tagger`   | Time the overs of a match by keyboard (signs in to the API to save)                     |
 
 | Decide                                                              | Replay                                                              | Insights                                                          |
 | ------------------------------------------------------------------- | ------------------------------------------------------------------- | ----------------------------------------------------------------- |
@@ -130,7 +130,7 @@ npm --prefix web run data:sample
 
 The first command builds tables from Cricsheet and downloads weather (kept in `data/raw`, so only
 once). The second tests every model on unseen seasons and writes `results.json` and the real
-situation to `web/public/data`. It also reads finished innings from the tagger's database, if that
+situations to `web/public/data`. It also reads finished innings from the tagger's database, if that
 is running. It writes the match replays and Insights figures too; after timing more innings,
 `uv run --directory ml overclock-publish` refreshes just those. The third lists everything new on
 the site. Each run is recorded with MLflow in `data/mlruns`.

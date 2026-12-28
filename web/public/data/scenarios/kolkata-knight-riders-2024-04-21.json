@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "is_sample": true,
+  "invented": [
+    "over_times",
+    "penalty_cost"
+  ],
+  "id": "kolkata-knight-riders-2024-04-21",
+  "title": "Kolkata Knight Riders defend 222 v Royal Challengers Bengaluru, 2024-04-21",
+  "batting_team": "Royal Challengers Bengaluru",
+  "bowling_team": "Kolkata Knight Riders",
+  "state": {
+    "scheduled_overs": 20,
+    "overs_completed": 12,
+    "runs": 145,
+    "wickets": 4,
+    "target": 223,
+    "elapsed_seconds": 3400,
+    "timeout_seconds_taken": 150,
+    "allowance_seconds": 0,
+    "last_bowler_id": "ad-russell",
+    "dew": 0.0
+  },
+  "model": {
+    "seconds_per_wicket": 75,
+    "runs_lost_per_wicket": 0.43,
+    "death_from_over": 17,
+    "dew_rise_per_over": 0.0,
+    "penalty_runs": 4.0,
+    "timeout_after_over": 16,
+    "uncertainty": {
+      "seconds": 7.0,
+      "runs": 2.5
+    }
+  },
+  "bowlers": [
+    {
+      "id": "harshit-rana",
+      "name": "Harshit Rana",
+      "type": "pace",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 11.38,
+        "sd": 4.47
+      },
+      "wickets": 0.478,
+      "dew_runs": 0.0,
+      "death_runs": 2.24
+    },
+    {
+      "id": "ma-starc",
+      "name": "MA Starc",
+      "type": "pace",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 10.98,
+        "sd": 4.47
+      },
+      "wickets": 0.493,
+      "dew_runs": 0.0,
+      "death_runs": 2.03
+    },
+    {
+      "id": "cv-varun",
+      "name": "CV Varun",
+      "type": "spin",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 215.0,
+        "sd": 14.0
+      },
+      "runs": {
+        "mean": 10.42,
+        "sd": 4.47
+      },
+      "wickets": 0.5,
+      "dew_runs": 0.0,
+      "death_runs": 2.13
+    },
+    {
+      "id": "sp-narine",
+      "name": "SP Narine",
+      "type": "spin",
+      "overs_bowled": 3,
+      "seconds": {
+        "mean": 215.0,
+        "sd": 14.0
+      },
+      "runs": {
+        "mean": 9.6,
+        "sd": 4.47
+      },
+      "wickets": 0.489,
+      "dew_runs": 0.0,
+      "death_runs": 1.93
+    },
+    {
+      "id": "suyash-sharma",
+      "name": "Suyash Sharma",
+      "type": "spin",
+      "overs_bowled": 2,
+      "seconds": {
+        "mean": 215.0,
+        "sd": 14.0
+      },
+      "runs": {
+        "mean": 10.66,
+        "sd": 4.47
+      },
+      "wickets": 0.487,
+      "dew_runs": 0.0,
+      "death_runs": 2.1
+    },
+    {
+      "id": "ad-russell",
+      "name": "AD Russell",
+      "type": "pace",
+      "overs_bowled": 1,
+      "seconds": {
+        "mean": 263.0,
+        "sd": 18.0
+      },
+      "runs": {
+        "mean": 11.36,
+        "sd": 4.47
+      },
+      "wickets": 0.501,
+      "dew_runs": 0.0,
+      "death_runs": 2.25
+    }
+  ]
+}

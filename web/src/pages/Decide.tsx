@@ -345,7 +345,7 @@ function Captaincy({ scenario, picker }: { scenario: Scenario; picker: ReactNode
             <p className="mt-4 text-sm text-muted">
               Each option plays out the rest of the innings {TRIALS.toLocaleString('en')} times.{' '}
               {scenario.invented
-                ? 'The score and bowlers are from the real match, and expected runs and wickets are learned from earlier seasons. The time used so far, over times and the cost of a penalty are invented, because nobody publishes them.'
+                ? 'The score and bowlers are from the real match, and expected runs and wickets are learned from earlier seasons. The time used so far, over times and the cost of a penalty are invented, because nobody publishes them. Today’s over-rate rules are used, even for older matches.'
                 : 'All rates are invented.'}{' '}
               Win and penalty ranges show how far the answer moves if those rates are wrong.{' '}
               {dewMatters

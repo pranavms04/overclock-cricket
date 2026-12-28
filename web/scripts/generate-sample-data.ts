@@ -235,7 +235,8 @@ const scenario = scenarioSchema.parse({
 const folder = join(OUT, 'scenarios')
 const real = readdirSync(folder)
   .filter((file) => !file.startsWith('sample'))
-  .sort()
+  // Names end with the date; newest first.
+  .sort((a, b) => b.slice(-15).localeCompare(a.slice(-15)))
   .map((file) => scenarioSchema.parse(JSON.parse(readFileSync(join(folder, file), 'utf8'))))
 
 const matchFolder = join(OUT, 'matches')

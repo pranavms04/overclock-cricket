@@ -209,6 +209,27 @@ test('the real situation says which parts are invented, and has no dew control',
   await expect(page.getByText('Sample data', { exact: true })).toBeVisible()
 })
 
+test('every real situation opens from the menu with a choice of bowlers', async ({ page }) => {
+  test.slow()
+  await page.goto('/decide')
+  const menu = page.getByLabel('Situation')
+  await expect(menu).toBeVisible()
+  const ids = await menu
+    .locator('option')
+    .evaluateAll((all) => all.map((o) => (o as HTMLOptionElement).value))
+  const real = ids.filter((id) => !id.startsWith('sample'))
+  expect(real.length).toBeGreaterThan(5)
+  // Names end with the date; newest first.
+  const dates = real.map((id) => id.slice(-10))
+  expect(dates).toEqual([...dates].sort().reverse())
+  for (const id of real) {
+    await menu.selectOption(id)
+    await expect(page).toHaveURL(new RegExp(id))
+    await expect(page.getByText('Sample data: times and penalty cost')).toBeVisible()
+    expect(await page.getByRole('button', { name: /^Bowl / }).count()).toBeGreaterThan(2)
+  }
+})
+
 test('a broken innings link starts a new one', async ({ page }) => {
   await page.goto('/decide?m=sample-chase&s=7&o=adeni.40')
   await expect(page.getByText(/not a legal innings/)).toBeVisible()

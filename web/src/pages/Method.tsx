@@ -43,9 +43,9 @@ export default function Method() {
           </p>
           <p className="mt-3">
             It simplifies: plans are not changed mid-innings, every batter is the same, and late
-            overs differ only by bowler. For the real situation, two settings were tuned on the 2014
-            to 2017 seasons so that its win chances matched what happened. One of them adds a run to
-            every over, so the runs shown for a single over are slightly high.
+            overs differ only by bowler. For the real situations, two settings were tuned on the
+            2014 to 2017 seasons so that its win chances matched what happened. One of them adds a
+            run to every over, so the runs shown for a single over are slightly high.
           </p>
         </section>
         <section>
