@@ -260,6 +260,10 @@ test('the case study shows its numbers and leads to a playable match', async ({ 
   await page.goto('/case-study')
   await expect(page.getByText(`${results.matches.toLocaleString('en')} IPL matches`)).toBeVisible()
   await expect(page.locator('main')).not.toContainText(/undefined|NaN/)
+  await expect(page.getByRole('link', { name: 'pranavms04 on GitHub' })).toHaveAttribute(
+    'href',
+    'https://github.com/pranavms04',
+  )
   await page.getByRole('link', { name: 'Captain the 2019 final' }).click()
   await expect(page.getByLabel('Situation')).toHaveValue('mumbai-indians-2019-05-12')
 })

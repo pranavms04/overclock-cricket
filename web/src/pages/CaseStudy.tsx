@@ -9,6 +9,7 @@ import { percent } from './decide/format'
 import { dewAnswer } from './method/dew'
 
 const FINAL = '/decide?m=mumbai-indians-2019-05-12'
+const AUTHOR = 'pranavms04'
 const count = (n: number) => n.toLocaleString('en')
 
 /** The whole project in about two minutes, for someone deciding whether to look further. */
@@ -23,6 +24,12 @@ export default function CaseStudy() {
       <p className="mt-4 max-w-prose text-lg">
         OverClock turns that question into something you can play. You captain the last eight overs
         of a real IPL chase, then see what a model would have done and what really happened.
+      </p>
+      <p className="mt-4">
+        Made by{' '}
+        <a className="font-semibold underline" href={`https://github.com/${AUTHOR}`}>
+          {AUTHOR} on GitHub
+        </a>
       </p>
       <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2">
         <Link
