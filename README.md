@@ -5,22 +5,23 @@ OverClock shows that trade-off and lets you captain the last eight overs against
 
 Independent project. Not affiliated with the BCCI, the IPL or any franchise.
 
-**[Open the site](https://pranavms04.github.io/overclock-cricket/)** or read the
-[two-minute case study](https://pranavms04.github.io/overclock-cricket/case-study/).
+**Live site: [pranavms04.github.io/overclock-cricket](https://pranavms04.github.io/overclock-cricket/)**
+
+Short on time? Read the [two-minute case study](https://pranavms04.github.io/overclock-cricket/case-study/).
 
 ![The penalty scene: the rope has turned red and one stretch of boundary has no fielder](docs/screenshots/story.jpg)
 
 ## What it does
 
-| Page          | What you can do there                                                                   |
-| ------------- | --------------------------------------------------------------------------------------- |
-| `/`           | Scroll through a 3D story of why time matters and why the choice is hard                |
-| `/decide`     | Captain the last eight overs of seven real chases, then compare yourself with the model |
-| `/match`      | Replay real 2026 matches over by over, with the field and charts linked                 |
-| `/insights`   | See what 46,000 overs say about pace, spin, dew and scoring                             |
-| `/method`     | Read how the numbers were made and tested, and what is wrong with them                  |
-| `/case-study` | Read the whole project in about two minutes                                             |
-| `/tagger`     | Time the overs of a match by keyboard (signs in to the API to save)                     |
+| Page                                                                        | What you can do there                                                                   |
+| --------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| [`/`](https://pranavms04.github.io/overclock-cricket/)                      | Scroll through a 3D story of why time matters and why the choice is hard                |
+| [`/decide`](https://pranavms04.github.io/overclock-cricket/decide/)         | Captain the last eight overs of seven real chases, then compare yourself with the model |
+| [`/match`](https://pranavms04.github.io/overclock-cricket/match/)           | Replay real 2026 matches over by over, with the field and charts linked                 |
+| [`/insights`](https://pranavms04.github.io/overclock-cricket/insights/)     | See what 46,000 overs say about pace, spin, dew and scoring                             |
+| [`/method`](https://pranavms04.github.io/overclock-cricket/method/)         | Read how the numbers were made and tested, and what is wrong with them                  |
+| [`/case-study`](https://pranavms04.github.io/overclock-cricket/case-study/) | Read the whole project in about two minutes                                             |
+| [`/tagger`](https://pranavms04.github.io/overclock-cricket/tagger/)         | Time the overs of a match by keyboard (signs in to the API to save)                     |
 
 | Decide                                                              | Replay                                                              | Insights                                                          |
 | ------------------------------------------------------------------- | ------------------------------------------------------------------- | ----------------------------------------------------------------- |
